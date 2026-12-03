@@ -5,8 +5,10 @@ template:
   bootswatch: sandstone
 reference:
 - title: Data manipulation and properties
-- contents:
+  contents:
   - appendLists
+  - assignList
+  - balancedClusters
   - bracket
   - combineDf
   - compareFloat
@@ -17,11 +19,13 @@ reference:
   - expandUnits
   - insert
   - insertCol
+  - insertRow
   - maxRuns
   - mirror
   - mmode
   - mergeLists
   - notIn
+  - rebalanceClusters
   - renameCol
   - renumSeq
   - rotateMatrix
@@ -34,7 +38,7 @@ reference:
   - unlistRecursive
   - unragMatrix
 - title: Dates
-- contents:
+  contents:
   - domLeap
   - domNonLeap
   - doyLeap
@@ -42,11 +46,11 @@ reference:
   - isLeapYear
   - yearFromDate
 - title: Geometry
-- contents:
+  contents:
   - pairDist
   - quadArea
-- title: Handling `NA`s
-- contents:
+- title: "Handling NAs"
+  contents:
   - starts_with("%")
   - isTRUENA
   - isFALSENA
@@ -54,7 +58,7 @@ reference:
   - naOmitMulti
   - naRows
 - title: Data properties
-- contents:
+  contents:
   - countDecDigits
   - longRun
   - is.wholeNumber
@@ -62,13 +66,13 @@ reference:
   - which.pmax
   - which.pmin
 - title: System
-- contents:
+  contents:
   - dirCreate
   - eps
   - listFiles
   - memUse
 - title: Text
-- contents:
+  contents:
   - capIt
   - forwardSlash
   - pmatchSafe
