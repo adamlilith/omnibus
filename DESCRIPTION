@@ -2,7 +2,7 @@ Package: omnibus
 Type: Package
 Title: Helper Tools for Managing Data, Dates, Missing Values, and Text
 Version: 1.2.16
-Date: 2026-12-02
+Date: 2026-12-03
 Authors@R: 
 	c(
 		person(
