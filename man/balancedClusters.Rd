@@ -7,12 +7,12 @@
 \usage{
 balancedClusters(x, k, maxIter = 100, ...)
 
-rebalanceClusters(dists, groups, maxIter = 100)
+rebalanceClusters(dists, clusters, maxIter = 100)
 }
 \arguments{
 \item{x}{A \code{data.frame} or \code{matrix} with at least two columns representing coordinates.}
 
-\item{k}{Numeric or integer: Number of groups to create.}
+\item{k}{Numeric or integer: Number of clusters to create.}
 
 \item{maxIter}{Numeric or integer: Maximum number of tries for re-balancing.}
 
@@ -20,7 +20,7 @@ rebalanceClusters(dists, groups, maxIter = 100)
 
 \item{dists}{A square distance matrix representing distances between coordinates.}
 
-\item{groups}{A vector with group memberships, one value per set of coordinates in \code{x} or row/column in \code{x}.}
+\item{clusters}{A vector with group memberships, one value per set of coordinates in \code{x} or row/column in \code{x}.}
 }
 \value{
 Both functions return a vector of cluster assignments, one value per coordinate set.
@@ -29,7 +29,7 @@ Both functions return a vector of cluster assignments, one value per coordinate 
 \code{balancedClusters()} takes as input a set of coordinates (two or more columns) and returns a vector indicating cluster membership such that clusters are as compact as possible while also having nearly the same number of members.
 }
 \details{
-\code{rebalanceClusters()} takes as input a distance matrix representing distances between coordinates and a vector indicating group memberships and re-assigns members to different groups so they are still as compact as possible while ensure the number of members in each group are as equal as possible.
+\code{rebalanceClusters()} takes as input a distance matrix representing distances between coordinates and a vector indicating group memberships and re-assigns members to different clusters so they are still as compact as possible while ensure the number of members in each group are as equal as possible.
 }
 \section{Functions}{
 \itemize{
@@ -43,18 +43,30 @@ coords <- data.frame(
   y = c(rnorm(120), rnorm(80, -3))
 )
 
+# balanced clusters
 groups2 <- balancedClusters(coords, k = 2)
 groups4 <- balancedClusters(coords, k = 4)
-groups8 <- balancedClusters(coords, k = 8)
-groups16 <- balancedClusters(coords, k = 16)
 
 oldpar <- par()
-par(mfrow = c(2, 2))
+par(mfrow = c(1, 2))
 
 plot(coords, col = groups2, pch = groups2, main = '2 groups')
 plot(coords, col = groups4, pch = groups4, main = '4 groups')
-plot(coords, col = groups8, pch = groups8, main = '8 groups')
-plot(coords, col = groups16, pch = groups16, main = '16 groups')
+
+par(oldpar)
+
+# rebalance clusters
+dists <- dist(coords) 
+clusts <- hclust(dists)
+prelim_clusts <- cutree(clusts, k = 3)
+balanced_clusts <- rebalanceClusters(dists, clusters = prelim_clusts)
+
+oldpar <- par()
+par(mfrow = c(1, 2))
+
+plot(coords, col = prelim_clusts, pch = prelim_clusts, main = 'Imbalanced')
+plot(coords, col = balanced_clusts, pch = balanced_clusts,
+  main = 'Balanced')
 
 par(oldpar)
 

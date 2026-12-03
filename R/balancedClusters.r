@@ -2,12 +2,12 @@
 #'
 #' `balancedClusters()` takes as input a set of coordinates (two or more columns) and returns a vector indicating cluster membership such that clusters are as compact as possible while also having nearly the same number of members.
 #'
-#' `rebalanceClusters()` takes as input a distance matrix representing distances between coordinates and a vector indicating group memberships and re-assigns members to different groups so they are still as compact as possible while ensure the number of members in each group are as equal as possible.
+#' `rebalanceClusters()` takes as input a distance matrix representing distances between coordinates and a vector indicating group memberships and re-assigns members to different clusters so they are still as compact as possible while ensure the number of members in each group are as equal as possible.
 #'
 #' @param x A `data.frame` or `matrix` with at least two columns representing coordinates.
-#' @param k Numeric or integer: Number of groups to create.
+#' @param k Numeric or integer: Number of clusters to create.
 #' @param dists A square distance matrix representing distances between coordinates.
-#' @param groups A vector with group memberships, one value per set of coordinates in `x` or row/column in `x`.
+#' @param clusters A vector with group memberships, one value per set of coordinates in `x` or row/column in `x`.
 #' @param maxIter Numeric or integer: Maximum number of tries for re-balancing.
 #' @param ... Arguments to pass to [stats::hclust()].
 #'
@@ -19,18 +19,30 @@
 #'   y = c(rnorm(120), rnorm(80, -3))
 #' )
 #'
+#' # balanced clusters
 #' groups2 <- balancedClusters(coords, k = 2)
 #' groups4 <- balancedClusters(coords, k = 4)
-#' groups8 <- balancedClusters(coords, k = 8)
-#' groups16 <- balancedClusters(coords, k = 16)
 #'
 #' oldpar <- par()
-#' par(mfrow = c(2, 2))
+#' par(mfrow = c(1, 2))
 #'
 #' plot(coords, col = groups2, pch = groups2, main = '2 groups')
 #' plot(coords, col = groups4, pch = groups4, main = '4 groups')
-#' plot(coords, col = groups8, pch = groups8, main = '8 groups')
-#' plot(coords, col = groups16, pch = groups16, main = '16 groups')
+#'
+#' par(oldpar)
+#'
+#' # rebalance clusters
+#' dists <- dist(coords) 
+#' clusts <- hclust(dists)
+#' prelim_clusts <- cutree(clusts, k = 3)
+#' balanced_clusts <- rebalanceClusters(dists, clusters = prelim_clusts)
+#' 
+#' oldpar <- par()
+#' par(mfrow = c(1, 2))
+#'
+#' plot(coords, col = prelim_clusts, pch = prelim_clusts, main = 'Imbalanced')
+#' plot(coords, col = balanced_clusts, pch = balanced_clusts,
+#'   main = 'Balanced')
 #'
 #' par(oldpar)
 #'
@@ -39,33 +51,33 @@ balancedClusters <- function(x, k, maxIter = 100, ...) {
 
     dists <- stats::dist(x)
     clust <- do.call(stats::hclust, list(d = dists, ...))
-    groups <- stats::cutree(clust, k = k)
+    clusters <- stats::cutree(clust, k = k)
 
-    groups <- rebalanceClusters(dists = dists, groups = groups, maxIter = maxIter)
-    groups
+    clusters <- rebalanceClusters(dists = dists, clusters = clusters, maxIter = maxIter)
+    clusters
 
 }
 
 #' @describeIn balancedClusters Re-assign clusters so they are of equal size
 #' @export
-rebalanceClusters <- function(dists, groups, maxIter = 100) {
+rebalanceClusters <- function(dists, clusters, maxIter = 100) {
 
     dists <- as.matrix(dists)
     nr <- nrow(dists)
     nc <- ncol(dists)
 
     if (nc != nr) stop('Distance matrix must be square.')
-    if (length(groups) != nr) stop('Distance matrix must have same number of rows/columns as the length of `groups`.')
+    if (length(clusters) != nr) stop('Distance matrix must have same number of rows/columns as the length of `groups`.')
 
     diag(dists) <- 0
     if (anyNA(dists)) stop('Distance matrix cannot contain NA values.')
 
-    uniqueGroups <- unique(groups)
-    k <- length(uniqueGroups)
-    if (k < 2L || k >= nr) return(groups)
+    uniqueClusters <- unique(clusters)
+    k <- length(uniqueClusters)
+    if (k < 2L || k >= nr) return(clusters)
 
     # map initial memberships to 1...k
-    clust <- match(groups, uniqueGroups)
+    clust <- match(clusters, uniqueClusters)
     counts <- tabulate(clust, nbins = k)
 
     # exact target sizes: floor(n / k) or ceiling(n / k)
@@ -175,5 +187,5 @@ rebalanceClusters <- function(dists, groups, maxIter = 100) {
 
     }
 
-    uniqueGroups[clust]
+    uniqueClusters[clust]
 }
