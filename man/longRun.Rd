@@ -28,5 +28,5 @@ longRun(x, 1)
 longRun(x, 1, wrap=TRUE)
 }
 \seealso{
-[base::rle()]
+\code{\link[base:rle]{base::rle()}}
 }

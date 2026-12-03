@@ -1,13 +1,13 @@
 #' Assign values in a named list
 #'
-#' @description This function takes as an argument a named list and assigns values to the calling environment where the assignments have the same names as the list elements. For example, if the list is named \code{list(a = 1, b = 2)}, then \code{assignList(list)} will create an object variable named \code{a} with a value of 1 and an object \code{b} a value of 2 in the calling environment.
+#' @description This function takes as an argument a named list and assigns values to the calling environment where the assignments have the same names as the list elements. For example, if the list is named `list(a = 1, b = 2)`, then `assignList(list)` will create an object variable named `a` with a value of 1 and an object `b` a value of 2 in the calling environment.
 #'
 #' @param x A named list of values to assign to the calling environment.
 #'
-#' @returns Returns \code{NULL} invisibly and as a side effect, creates variables in the calling environment.
+#' @returns Returns `NULL` invisibly and as a side effect, creates variables in the calling environment.
 #'
 #' @examples
-#' 
+#'
 #' # create a named list
 #' myList <- list(a_TEMP = 1, b_TEMP = 2, c_TEMP = 'three')
 #' ls() # What is in the environment before we assign the list?

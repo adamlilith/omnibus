@@ -4,7 +4,7 @@
 #'
 #' @param x Character or character vector.
 #' @return Character or character vector.
-#' @seealso \code{\link{toupper}}, \code{\link{tolower}}, 
+#' @seealso [toupper()], [tolower()],
 #' @examples
 #' x <- c('shots', 'were', 'exchanged at the ', 'hospital.')
 #' capIt(x)

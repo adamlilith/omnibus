@@ -24,7 +24,7 @@ mirror(x)
 x <- c('Water', 'water', 'everywhere')
 mirror(x)
 
-# last value will return NA because the exponentiation does not 
+# last value will return NA because the exponentiation does not
 # make sense when written backwards
 x <- c(3.14159, 2.71828, 6.02214076e+23)
 

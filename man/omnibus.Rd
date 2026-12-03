@@ -13,88 +13,101 @@ Create an issue on \href{https://github.com/adamlilith/omnibus/issues}{GitHub}.
 }
 \section{Data manipulation and properties}{
 
-		\code{\link{appendLists}}: Merge lists, appending elements with the same name. \cr
-		\code{\link{assignList}}: Assign values in a named list. \cr
-		\code{\link{balancedClusters}}: Cluster coordinates into equal-sized groups. \cr
-		\code{\link{bracket}}: Find values that bracket a given number. \cr
-		\code{\link{combineDf}}: Combine data frames with different schema. \cr
-		\code{\link{compareFloat}}: Compare values to floating-point precision. \cr
-		\code{\link{corner}}: Corner of a matrix or data frame. \cr
-		\code{\link{convertUnits}}: Convert length or areal units. \cr
-		\code{\link{conversionFactors}}: Data frame of conversion factors for length or areal units. \cr
-		\code{\link{cull}}: Force vectors or matrices/data frames to have the same length or number of rows. \cr
-		\code{\link{expandUnits}}: Convert unit abbreviations to proper unit names. \cr
-		\code{\link{insert}}: Insert values into a vector. \cr
-		\code{\link{insertCol}} and \code{\link{insertRow}}: Insert column(s)/row(s) in a matrix or data frame. \cr
-		\code{\link{maxRuns}}: Maximum number of continuous "runs" of values meeting a particular condition. \cr
-		\code{\link{mirror}}: Flip an object left-right (or up-down). \cr
-		\code{\link{mmode}}: Modal value(s). \cr
-		\code{\link{mergeLists}}: Merge lists, with precedence for elements of one list over another if they have the same names. \cr
-		\code{\link{notIn}} and \code{\link[omnibus:notIn]{\%notin\%}}: Opposite of \code{\%in\%}. \cr
-		\code{\link{rebalanceClusters}}: Rebalance group assignments so clusters have equal size. \cr
-		\code{\link{renameCol}}: Rename a column. \cr
-		\code{\link{renumSeq}}: Renumber a sequence. \cr
-		\code{\link{rotateMatrix}}: Rotate a matrix. \cr
-		\code{\link{roundTo}}: Rounds a value to the nearest target value. \cr
-		\code{\link{rowColIndexing}}: Convert between row and column indexing of a matrix. \cr
-		\code{\link{runifMatrix}}: Create a matrix of random uniform values, possibly with standardization by row or column. \cr
-		\code{\link{side}}: Left/right side of a data frame or matrix. \cr
-		\code{\link{stretchMinMax}}: Rescale values to a given range. \cr
-		\code{\link{unlistRecursive}}: For any object in a list that is also a list, unlist it. \cr
-		\code{\link{unragMatrix}}: Turn a "ragged" matrix into a "ragged" vector. \cr
+\itemize{
+\item \code{\link[=appendLists]{appendLists()}}: Merge lists, appending elements with the same name.
+\item \code{\link[=assignList]{assignList()}}: Assign values in a named list.
+\item \code{\link[=balancedClusters]{balancedClusters()}}: Cluster coordinates into equal-sized groups.
+\item \code{\link[=bracket]{bracket()}}: Find values that bracket a given number.
+\item \code{\link[=combineDf]{combineDf()}}: Combine data frames with different schema.
+\item \code{\link[=compareFloat]{compareFloat()}}: Compare values to floating-point precision.
+\item \code{\link[=corner]{corner()}}: Corner of a matrix or data frame.
+\item \code{\link[=convertUnits]{convertUnits()}}: Convert length or areal units.
+\item \link{conversionFactors}: Data frame of conversion factors for length or areal units.
+\item \code{\link[=cull]{cull()}}: Force vectors or matrices/data frames to have the same length or number of rows.
+\item \code{\link[=expandUnits]{expandUnits()}}: Convert unit abbreviations to proper unit names.
+\item \code{\link[=insert]{insert()}}: Insert values into a vector.
+\item \code{\link[=insertCol]{insertCol()}} and \code{\link[=insertRow]{insertRow()}}: Insert column(s)/row(s) in a matrix or data frame.
+\item \code{\link[=maxRuns]{maxRuns()}}: Maximum number of continuous "runs" of values meeting a particular condition.
+\item \code{\link[=mirror]{mirror()}}: Flip an object left-right (or up-down).
+\item \code{\link[=mmode]{mmode()}}: Modal value(s).
+\item \code{\link[=mergeLists]{mergeLists()}}: Merge lists, with precedence for elements of one list over another if they have the same names.
+\item \code{\link[=notIn]{notIn()}} and \code{\link[=notIn]{notIn()}}: Opposite of \code{\%in\%}.
+\item \code{\link[=rebalanceClusters]{rebalanceClusters()}}: Rebalance group assignments so clusters have equal size.
+\item \code{\link[=renameCol]{renameCol()}}: Rename a column.
+\item \code{\link[=renumSeq]{renumSeq()}}: Renumber a sequence.
+\item \code{\link[=rotateMatrix]{rotateMatrix()}}: Rotate a matrix.
+\item \code{\link[=roundTo]{roundTo()}}: Rounds a value to the nearest target value.
+\item \code{\link[=rowColIndexing]{rowColIndexing()}}: Convert between row and column indexing of a matrix.
+\item \code{\link[=runifMatrix]{runifMatrix()}}: Create a matrix of random uniform values, possibly with standardization by row or column.
+\item \code{\link[=side]{side()}}: Left/right side of a data frame or matrix.
+\item \code{\link[=stretchMinMax]{stretchMinMax()}}: Rescale values to a given range.
+\item \code{\link[=unlistRecursive]{unlistRecursive()}}: For any object in a list that is also a list, unlist it.
+\item \code{\link[=unragMatrix]{unragMatrix()}}: Turn a "ragged" matrix into a "ragged" vector.
+}
 }
 
 \section{Dates}{
 
-		\code{\link{domLeap}}: Data frame of days of each month in a leap year. \cr
-		\code{\link{domNonLeap}}: Data frame of days of each month in a non-leap year. \cr
-		\code{\link{doyLeap}}: Data frame of days of year in a leap year. \cr
-		\code{\link{doyNonLeap}}: Data frame of days of year in a non-leap year. \cr
-	\code{\link{isLeapYear}}: Is a year a leap year?  \cr
-		\code{\link{yearFromDate}}: Attempt to find the year across dates with non-standard formats. \cr
+\itemize{
+\item \link{domLeap}: Data frame of days of each month in a leap year.
+\item \link{domNonLeap}: Data frame of days of each month in a non-leap year.
+\item \link{doyLeap}: Data frame of days of year in a leap year.
+\item \link{doyNonLeap}: Data frame of days of year in a non-leap year.
+\item \code{\link[=isLeapYear]{isLeapYear()}}: Is a year a leap year?
+\item \code{\link[=yearFromDate]{yearFromDate()}}: Attempt to find the year across dates with non-standard formats.
+}
 }
 
 \section{Geometry}{
 
-		\code{\link{pairDist}}: Pairwise Euclidean distance between two sets of points. \cr
-	\code{\link{quadArea}}: Area of a quadrilateral. \cr
+\itemize{
+\item \code{\link[=pairDist]{pairDist()}}: Pairwise Euclidean distance between two sets of points.
+\item \code{\link[=quadArea]{quadArea()}}: Area of a quadrilateral.
+}
 }
 
 \section{Handling \code{NAs}}{
 
-		\code{\link[omnibus:naCompare]{\%<=na\%}}, \code{\link[omnibus:naCompare]{\%==na\%}}, \code{\link[omnibus:naCompare]{\%!=na\%}}, \code{\link[omnibus:naCompare]{\%>na\%}}, and \code{\link[omnibus:naCompare]{\%>=na\%}}: Comparative operations (\code{>}, \code{>=}, \code{==}, \code{!=}, \code{<}, \code{<=}) but returns \code{FALSE} for \code{NA} cases (versus \code{NA}). \cr
-		\code{\link{isTRUENA}} and \code{\link{isFALSENA}}: Logical operators robust to \code{NA}. \cr
-		\code{\link{naCompare}}: Comparative operations (\code{>}, \code{>=}, \code{==}, \code{!=}, \code{<}, \code{<=}) but returns \code{FALSE} for \code{NA} cases (versus \code{NA}). \cr
-		\code{\link{naOmitMulti}}: Remove elements of multiple vectors if at least one element is \code{NA} or rows of matrices/data frames if at least one row has an \code{NA}. \cr
-		\code{\link{naRows}}: Indices of rows with at least one \code{NA}. Same as \code{which(!complete.cases(x))}. \cr
+\itemize{
+\item \code{\link[=naCompare]{naCompare()}} and package-qualified variants: Comparative operations (\code{>}, \code{>=}, \code{==}, \code{!=}, \code{<}, \code{<=}) return \code{FALSE} for \code{NA} cases (versus \code{NA}).
+\item \code{\link[=isTRUENA]{isTRUENA()}} and \code{\link[=isFALSENA]{isFALSENA()}}: Logical operators robust to \code{NA}.
+\item \code{\link[=naOmitMulti]{naOmitMulti()}}: Remove elements of multiple vectors if at least one element is \code{NA} or rows of matrices/data frames if at least one row has an \code{NA}.
+\item \code{\link[=naRows]{naRows()}}: Indices of rows with at least one \code{NA}. Same as \code{which(!complete.cases(x))}.
+}
 }
 
 \section{Data properties}{
 
-		\code{\link{countDecDigits}}: Count number of digits after a decimal. \cr
-		\code{\link{longRun}}: Longest run of a given sequence in a vector. \cr
-		\code{\link{is.wholeNumber}}: Is a value a whole number to within floating-point precision?. \cr
-		\code{\link{roundedSigDigits}}: Infers the number of significant digits represented by a decimal representation of a division operation or digits place to which an integer was rounded. \cr
-		\code{\link{which.pmax}} and \code{\link{which.pmin}}: Combine \code{\link{which.max}} with \code{\link{pmax}}, and \code{\link{which.min}} with \code{\link{pmin}} (vectorized \code{\link{which.max}} and \code{\link{which.min}}). \cr
+\itemize{
+\item \code{\link[=countDecDigits]{countDecDigits()}}: Count number of digits after a decimal.
+\item \code{\link[=longRun]{longRun()}}: Longest run of a given sequence in a vector.
+\item \code{\link[=is.wholeNumber]{is.wholeNumber()}}: Is a value a whole number to within floating-point precision?.
+\item \code{\link[=roundedSigDigits]{roundedSigDigits()}}: Infers the number of significant digits represented by a decimal representation of a division operation or digits place to which an integer was rounded.
+\item \code{\link[=which.pmax]{which.pmax()}} and \code{\link[=which.pmin]{which.pmin()}}: Combine \code{\link[=which.max]{which.max()}} with \code{\link[=pmax]{pmax()}}, and \code{\link[=which.min]{which.min()}} with \code{\link[=pmin]{pmin()}} (vectorized \code{\link[=which.max]{which.max()}} and \code{\link[=which.min]{which.min()}}).
+}
 }
 
 \section{System}{
 
-		\code{\link{dirCreate}}: Nicer version of \code{\link{dir.create}}. \cr
-		\code{\link{eps}}: Smallest floating point value your computer can think of. \cr
-		\code{\link{listFiles}}: Nicer version of \code{\link{list.files}}. \cr
-	\code{\link{memUse}}: Display largest objects in memory. \cr
-	\code{\link{screenRes}}: Screen resolution. \cr
+\itemize{
+\item \code{\link[=dirCreate]{dirCreate()}}: Nicer version of \code{\link[=dir.create]{dir.create()}}.
+\item \code{\link[=eps]{eps()}}: Smallest floating point value your computer can think of.
+\item \code{\link[=listFiles]{listFiles()}}: Nicer version of \code{\link[=list.files]{list.files()}}.
+\item \code{\link[=memUse]{memUse()}}: Display largest objects in memory.
+\item \code{\link[=screenRes]{screenRes()}}: Screen resolution.
+}
 }
 
 \section{Text}{
 
-		\code{\link{capIt}}: Capitalize first letter of a string. \cr
-		\code{\link{forwardSlash}}: Replace backslash with forward slash. \cr
-		\code{\link{pmatchSafe}}: Partial matching of strings with error checking. \cr
-		\code{\link{prefix}}: Add repeating character to a string to ensure it has a user-defined length (e.g., \code{7} --> \code{007}). \cr
-		\code{\link{rstring}}: Make a nearly-guaranteed unique string. \cr
-		\code{\link{say}}: Replacement for \code{print('abc'); flush.console}. \cr
+\itemize{
+\item \code{\link[=capIt]{capIt()}}: Capitalize first letter of a string.
+\item \code{\link[=forwardSlash]{forwardSlash()}}: Replace backslash with forward slash.
+\item \code{\link[=pmatchSafe]{pmatchSafe()}}: Partial matching of strings with error checking.
+\item \code{\link[=prefix]{prefix()}}: Add repeating character to a string to ensure it has a user-defined length (e.g., \code{7} --> \code{007}).
+\item \code{\link[=rstring]{rstring()}}: Make a nearly-guaranteed unique string.
+\item \code{\link[=say]{say()}}: Replacement for \verb{print('abc'); flush.console}.
+}
 }
 
 \seealso{

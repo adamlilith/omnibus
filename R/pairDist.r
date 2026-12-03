@@ -1,11 +1,11 @@
-#' Calculate pairwise distances between two matrices or data frames.
+#' Calculate pairwise distances between two matrices or data frames
 #'
 #' This function takes two data frames or matrices and returns a matrix of pairwise Euclidean distances between the two.
 #' @param x1 Data frame or matrix one or more columns wide.
-#' @param x2 Data frame or matrix one or more columns wide. If \code{NULL}, then pairwise distances between all points in \code{x1} are calculated.
-#' @param na.rm Logical, if \code{TRUE} then any rows in \code{x1} or \code{x2} with at least one \code{NA} are removed first.
-#' @return Matrix with \code{nrow(x1)} rows and \code{nrow(x2)} columns. Values are the distance between each row of \code{x1} and row of \code{x2}.
-#' @seealso \code{\link[stats]{dist}}
+#' @param x2 Data frame or matrix one or more columns wide. If `NULL`, then pairwise distances between all points in `x1` are calculated.
+#' @param na.rm Logical, if `TRUE` then any rows in `x1` or `x2` with at least one `NA` are removed first.
+#' @return Matrix with `nrow(x1)` rows and `nrow(x2)` columns. Values are the distance between each row of `x1` and row of `x2`.
+#' @seealso [stats::dist()]
 #' @examples
 #'
 #' x1 <- data.frame(x=sample(1:30, 30), y=sort(round(100 * rnorm(30))), z=sample(1:30, 30))

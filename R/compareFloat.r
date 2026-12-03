@@ -3,39 +3,39 @@
 #' These functions compare values while accounting for differences in floating point precision.
 #'
 #' @param x,y Numeric
-#' @param op Operator for comparison (must be in quotes): \code{"<"}, \code{">"}, \code{"<="}, \code{">="}, \code{"=="}, or \code{"!="}
-#' @param tol Tolerance value: The largest absolute difference between \code{x} and \code{y} that is to be considered equality. The default is \code{.Machine$double.eps^0.5}.
+#' @param op Operator for comparison (must be in quotes): `"<"`, `">"`, `"<="`, `">="`, `"=="`, or `"!="`
+#' @param tol Tolerance value: The largest absolute difference between `x` and `y` that is to be considered equality. The default is `.Machine$double.eps^0.5`.
 #'
-#' @return \code{TRUE}, \code{FALSE}, or \code{NA}
-#' 
+#' @return `TRUE`, `FALSE`, or `NA`
+#'
 #' @examples
 #' x <- 0.9 - 0.8
 #' y <- 0.8 - 0.7
-#' 
+#'
 #' x < y
 #' x %<% y
 #' compareFloat(x, y, "<")
-#' 
+#'
 #' x <= y
 #' x %<=% y
 #' compareFloat(x, y, "<=")
-#' 
+#'
 #' x == y
 #' x %==% y
 #' compareFloat(x, y, "==")
-#' 
+#'
 #' y > x
 #' y %>% x
 #' compareFloat(y, x, ">")
-#' 
+#'
 #' y >= x
 #' y %>=% x
 #' compareFloat(y, x, ">=")
-#' 
+#'
 #' x != y
 #' x %!=% y
 #' compareFloat(x, y, "!=")
-#' 
+#'
 #' @export
 compareFloat <- compiler::cmpfun(function(x, y, op, tol = .Machine$double.eps^0.5) {
 

@@ -3,10 +3,10 @@
 #' Displays the largest objects in memory
 #'.
 #' @param n Positive integer: Maximum number of objects to display.
-#' @param orderBy Either \code{'size'} (default) or \code{'name'}.
-#' @param decreasing Logical, if \code{TRUE} (default), objects are displayed from largest to smallest.
-#' @param pos Environment from which to obtain size of objects. Default is 1. See \code{\link{ls}}.
-#' @param ... Other arguments to pass to \code{\link{ls}}.
+#' @param orderBy Either `'size'` (default) or `'name'`.
+#' @param decreasing Logical, if `TRUE` (default), objects are displayed from largest to smallest.
+#' @param pos Environment from which to obtain size of objects. Default is 1. See [ls()].
+#' @param ... Other arguments to pass to [ls()].
 #'
 #' @returns Data frame.
 #' @examples

@@ -27,5 +27,5 @@ rotateMatrix(x, 7) # slight rotation
 rotateMatrix(x, 5) # no rotation because angle is too small
 }
 \seealso{
-[base::t()]
+\code{\link[base:t]{base::t()}}
 }

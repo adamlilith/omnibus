@@ -33,5 +33,5 @@ unlistRecursive(x)
 
 }
 \seealso{
-\code{\link{unlist}}
+\code{\link[=unlist]{unlist()}}
 }

@@ -7,7 +7,7 @@
 screenRes()
 }
 \value{
-A list with two elements: `width` and `height`, which are the width and height of the screen in pixels.
+A list with two elements: \code{width} and \code{height}, which are the width and height of the screen in pixels.
 }
 \description{
 This function finds the screen resolution of the current device. It should work on Windows, macOS, and Linux systems.

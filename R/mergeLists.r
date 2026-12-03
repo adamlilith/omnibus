@@ -6,7 +6,7 @@
 #'
 #' @returns A list.
 #'
-#' @seealso \code{\link{appendLists}}
+#' @seealso [appendLists()]
 #'
 #' @examples
 #'

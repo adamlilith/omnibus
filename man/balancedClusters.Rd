@@ -16,17 +16,17 @@ rebalanceClusters(dists, groups, maxIter = 100)
 
 \item{maxIter}{Numeric or integer: Maximum number of tries for re-balancing.}
 
-\item{...}{Arguments to pass to \code{\link[stats]{hclust}}.}
+\item{...}{Arguments to pass to \code{\link[stats:hclust]{stats::hclust()}}.}
 
 \item{dists}{A square distance matrix representing distances between coordinates.}
 
-\item{groups}{A vector with group memberships, one value per set of coordinates in `x` or row/column in \code{x}.}
+\item{groups}{A vector with group memberships, one value per set of coordinates in \code{x} or row/column in \code{x}.}
 }
 \value{
 Both functions return a vector of cluster assignments, one value per coordinate set.
 }
 \description{
-\code{balancedClusters()} takes as input a set of coordinates (two or more columns) and returns a vector indicating cluster membership such that clusters are as compact as possible while also having nearly the same number of members. \cr \cr
+\code{balancedClusters()} takes as input a set of coordinates (two or more columns) and returns a vector indicating cluster membership such that clusters are as compact as possible while also having nearly the same number of members.
 }
 \details{
 \code{rebalanceClusters()} takes as input a distance matrix representing distances between coordinates and a vector indicating group memberships and re-assigns members to different groups so they are still as compact as possible while ensure the number of members in each group are as equal as possible.

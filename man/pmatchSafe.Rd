@@ -27,13 +27,13 @@ pmatchSafe(
 
 \item{nmax}{Positive numeric integer: Maximum allowable number of matches. If more than this number of matches is found, an error will be thrown (regardless of the value of \code{error}).}
 
-\item{...}{Arguments to pass to \code{\link{pmatch}}.}
+\item{...}{Arguments to pass to \code{\link[=pmatch]{pmatch()}}.}
 }
 \value{
 One or more of the values in \code{table}.
 }
 \description{
-This function is the same as \code{\link{pmatch}}, but it can throw an error instead of \code{NA} if not match is found, and can be forced to throw the error if more than the desired number of matches is found.
+This function is the same as \code{\link[=pmatch]{pmatch()}}, but it can throw an error instead of \code{NA} if not match is found, and can be forced to throw the error if more than the desired number of matches is found.
 }
 \examples{
 

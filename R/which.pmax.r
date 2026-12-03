@@ -1,10 +1,10 @@
 #' Which vector has maximum value at each element
 #'
-#' These functions are vectorized versions of \code{which.max} and \code{which.min}, which return the index of the value that is maximum or minimum (or the first maximum/minimum value, if there is a tie). In this case, the function is supplied two or more vectors of the same length. For each element at the same position (e.g., the first element in each vector, then the second element, etc.) the function returns an integer indicating which vector has the highest or lowest value (or the index of the first vector with the highest or lowest value in case of ties).
+#' These functions are vectorized versions of `which.max` and `which.min`, which return the index of the value that is maximum or minimum (or the first maximum/minimum value, if there is a tie). In this case, the function is supplied two or more vectors of the same length. For each element at the same position (e.g., the first element in each vector, then the second element, etc.) the function returns an integer indicating which vector has the highest or lowest value (or the index of the first vector with the highest or lowest value in case of ties).
 #' @param ... Two or more vectors. If lengths do not match, the results will likely be be unanticipated.
-#' @param na.rm Logical, if \code{FALSE} and any of the vectors contains an \code{NA} or \code{NaN}, the function will return an \code{NA}. If \code{TRUE} (default), then \code{NA} will only be returned if all elements at that position are \code{NA} or \code{NaN}.
+#' @param na.rm Logical, if `FALSE` and any of the vectors contains an `NA` or `NaN`, the function will return an `NA`. If `TRUE` (default), then `NA` will only be returned if all elements at that position are `NA` or `NaN`.
 #' @return Vector the same length as the input, with numeric values indicating which vector has the highest value at that position. In case of ties, the index of the first vector is returned.
-#' @seealso \code{\link{which.max}}, \code{\link{which.min}}, \code{\link{pmax}}, \code{\link{pmin}}
+#' @seealso [which.max()], [which.min()], [pmax()], [pmin()]
 #' @examples
 #' set.seed(123)
 #' a <- sample(9, 5)

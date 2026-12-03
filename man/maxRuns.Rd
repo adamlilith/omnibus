@@ -19,7 +19,7 @@ maxRuns(x, fx, args = NULL, failIfAllNA = FALSE)
 Lengths of successive runs of elements that meet the criterion. A single value of 0 indicates no conditions meet the criterion.
 }
 \description{
-Consider an ordered set of values, say 0, 4, 0, 0, 0, 2, 0, 10. We can ask, "What is the number of times in which zeros appear successively?" This function can answer this question and similar ones. What is considered a "run" is defined by a user-supplied function that must have a \code{TRUE}/\code{FALSE} output. For example, a "run" could be any succession of values less than two, in which case the criterion function would be \code{function(x) < 2}, or any succession of values not equal to 0, in which case the function would be \code{function(x) x != 0}.
+Consider an ordered set of values, say 0, 4, 0, 0, 0, 2, 0, 10. We can ask, "What is the number of times in which zeros appear successively?" This function can answer this question and similar ones. What is considered a "run" is defined by a user-supplied function that must have a \code{TRUE}/\code{FALSE} output. For example, a "run" could be any succession of values less than two, in which case the criterion function would be \verb{function(x) < 2}, or any succession of values not equal to 0, in which case the function would be \code{function(x) x != 0}.
 }
 \examples{
 
@@ -29,7 +29,7 @@ maxRuns(x, fx)
 
 fx <- function(x) x > 0
 maxRuns(x, fx)
- 
+
 fx <- function(x) x > 0 & x < 5
 maxRuns(x, fx)
 
@@ -37,14 +37,14 @@ x <- c(1, 4, 0, 0, 0, 2, 0, 10)
 fx <- function(x, th) x == th
 maxRuns(x, fx, args=list(th=0))
 
-# "count" NA as an observation 
+# "count" NA as an observation
 x <- c(1, 4, 0, 0, 0, NA, 0, 10)
 fx <- function(x, th) ifelse(is.na(x), FALSE, x == th)
 maxRuns(x, fx, args=list(th=0))
- 
+
 # include NAs as part of a run
 x <- c(1, 4, 0, 0, 0, NA, 0, 10)
 fx <- function(x, th) ifelse(is.na(x), TRUE, x == th)
 maxRuns(x, fx, args=list(th=0))
- 
+
 }

@@ -9,7 +9,7 @@ corner(x, corner = 1, size = 5)
 \arguments{
 \item{x}{Data frame or matrix.}
 
-\item{corner}{Integer in the set {\code{1, 2, 3, 4}} or character in the set {\code{'topleft', 'topright', 'bottomleft', 'bottomright'}} or in the set {\code{'tl', 'tr', 'bl', 'br'}}. Indicates which corner to return. Integers 1, 2, 3 and 4 correspond to top left, top right, bottom left, and bottom right corners. The default is 1, the top left corner.}
+\item{corner}{Integer \code{1}, \code{2}, \code{3}, or \code{4}, or character string \code{'topleft'}, \code{'topright'}, \code{'bottomleft'}, \code{'bottomright'}, \code{'tl'}, \code{'tr'}, \code{'bl'}, or \code{'br'}. Indicates which corner to return. Integers 1, 2, 3 and 4 correspond to top left, top right, bottom left, and bottom right corners. The default is 1, the top left corner.}
 
 \item{size}{Positive integer, number of rows and columns to return. If there are fewer columns/rows than indicated then all columns/rows are returned.}
 }
@@ -28,5 +28,5 @@ corner(x, 3)
 corner(x, 4)
 }
 \seealso{
-\code{\link{side}}, \code{\link[utils]{head}}, \code{\link[utils]{tail}}
+\code{\link[=side]{side()}}, \code{\link[utils:head]{utils::head()}}, \code{\link[utils:tail]{utils::tail()}}
 }

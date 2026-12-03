@@ -2,7 +2,7 @@
 % Please edit documentation in R/pairDist.r
 \name{pairDist}
 \alias{pairDist}
-\title{Calculate pairwise distances between two matrices or data frames.}
+\title{Calculate pairwise distances between two matrices or data frames}
 \usage{
 pairDist(x1, x2 = NULL, na.rm = FALSE)
 }
@@ -28,5 +28,5 @@ pairDist(x1)
 
 }
 \seealso{
-\code{\link[stats]{dist}}
+\code{\link[stats:dist]{stats::dist()}}
 }

@@ -13,6 +13,7 @@ Authors@R:
 			comment = c(ORCID = '0000-0002-6420-1659')
 		)
 	)
+Author: Adam B. Smith [aut, cre]
 Maintainer: Adam B. Smith <adam.smith@mobot.org>
 Description: An assortment of helper functions for managing data (e.g.,
 	rotating values in matrices by a user-defined angle, switching from
@@ -30,4 +31,5 @@ LazyLoad: yes
 URL: https://github.com/adamlilith/omnibus, https://adamlilith.github.io/omnibus/
 BugReports: https://github.com/adamlilith/omnibus/issues
 Encoding: UTF-8
-Config/roxygen2/version: 8.1.1
+Roxygen: list(markdown = TRUE)
+Config/roxygen2/version: 8.1.2

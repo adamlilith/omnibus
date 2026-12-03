@@ -4,11 +4,11 @@
 #'
 #' @docType data
 #'
-#' @format An object of class \code{'data.frame'}.
+#' @format An object of class `'data.frame'`.
 #'
 #' @keywords datasets
 #'
-#' @seealso \code{\link{convertUnits}}, \code{\link{expandUnits}}
+#' @seealso [convertUnits()], [expandUnits()]
 #'
 #' @examples
 #' data(conversionFactors)

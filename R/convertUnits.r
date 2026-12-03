@@ -2,36 +2,35 @@
 #'
 #' @description This function converts length and area values from one unit to another (e.g., meters to miles, or square yards to acres). Alternatively, it provides the conversion factor for changing one unit to another.
 #'
-#' @param from,to Character: Names of the units to convert from/to. Partial matching is used, and case is ignored. Valid values are listed below. The \code{'*2'} values represent areas (e.g., \code{'m2'} is "meters-squared").
-#' \itemize{
-#' \item \code{'m'} or \code{'meters'}
-#' \item  \code{'m2'} or \code{'meters2'}
-#' \item \code{'km'} or \code{'kilometers'}
-#' \item \code{'km2'} or \code{'kilometers2'}
-#' \item \code{'mi'} or \code{'miles'}
-#' \item \code{'mi2'} or \code{'miles2'}
-#' \item \code{'ft'} or \code{'feet'}
-#' \item \code{'ft2'} or \code{'feet2'}
-#' \item \code{'yd'} or \code{'yards'}
-#' \item \code{'yd2'} or \code{'yards2'}
-#' \item \code{'ac'} or \code{'acres'}
-#' \item \code{'ha'} or \code{'hectares'}
-#' \item \code{'nmi'} or \code{'nautical miles'}
-#' \item \code{'nmi2'} or \code{'nautical miles2'}
-#' }
+#' @param from,to Character: Names of the units to convert from/to. Partial matching is used, and case is ignored. Valid values are listed below. The `'*2'` values represent areas (e.g., `'m2'` is "meters-squared").
 #'
-#' @param x Numeric or \code{NULL} (default). The value(s) to convert in the unit specified by \code{from}. If left as \code{NULL}, the conversion factor is reported instead.
+#' * `'m'` or `'meters'`
+#' * `'m2'` or `'meters2'`
+#' * `'km'` or `'kilometers'`
+#' * `'km2'` or `'kilometers2'`
+#' * `'mi'` or `'miles'`
+#' * `'mi2'` or `'miles2'`
+#' * `'ft'` or `'feet'`
+#' * `'ft2'` or `'feet2'`
+#' * `'yd'` or `'yards'`
+#' * `'yd2'` or `'yards2'`
+#' * `'ac'` or `'acres'`
+#' * `'ha'` or `'hectares'`
+#' * `'nmi'` or `'nautical miles'`
+#' * `'nmi2'` or `'nautical miles2'`
 #'
-#' @seealso \code{\link{expandUnits}}, \code{\link{conversionFactors}}
-#' 
+#' @param x Numeric or `NULL` (default). The value(s) to convert in the unit specified by `from`. If left as `NULL`, the conversion factor is reported instead.
+#'
+#' @seealso [expandUnits()], [conversionFactors]
+#'
 #' @examples
-#' 
+#'
 #' # conversion
 #' convertUnits(from = 'm', to = 'km', 250)
 #' convertUnits(from = 'm', to = 'mi', 250)
 #' convertUnits(from = 'm2', to = 'km2', 250)
 #'
-#' # conversion factors 
+#' # conversion factors
 #' convertUnits(from = 'm', to = 'km')
 #' convertUnits(from = 'm')
 #' convertUnits(to = 'm')

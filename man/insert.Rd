@@ -32,5 +32,5 @@ insert(-1, into, at)
 
 }
 \seealso{
-\code{\link{insertCol}}, \code{\link{insertRow}}
+\code{\link[=insertCol]{insertCol()}}, \code{\link[=insertRow]{insertRow()}}
 }

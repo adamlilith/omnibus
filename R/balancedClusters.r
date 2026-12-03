@@ -1,39 +1,39 @@
 #' Create compact clusters of roughly equal size
-#' 
-#' \code{balancedClusters()} takes as input a set of coordinates (two or more columns) and returns a vector indicating cluster membership such that clusters are as compact as possible while also having nearly the same number of members. \cr \cr
-#' 
-#' \code{rebalanceClusters()} takes as input a distance matrix representing distances between coordinates and a vector indicating group memberships and re-assigns members to different groups so they are still as compact as possible while ensure the number of members in each group are as equal as possible.
 #'
-#' @param x A \code{data.frame} or \code{matrix} with at least two columns representing coordinates.
+#' `balancedClusters()` takes as input a set of coordinates (two or more columns) and returns a vector indicating cluster membership such that clusters are as compact as possible while also having nearly the same number of members.
+#'
+#' `rebalanceClusters()` takes as input a distance matrix representing distances between coordinates and a vector indicating group memberships and re-assigns members to different groups so they are still as compact as possible while ensure the number of members in each group are as equal as possible.
+#'
+#' @param x A `data.frame` or `matrix` with at least two columns representing coordinates.
 #' @param k Numeric or integer: Number of groups to create.
 #' @param dists A square distance matrix representing distances between coordinates.
-#' @param groups A vector with group memberships, one value per set of coordinates in `x` or row/column in \code{x}.
+#' @param groups A vector with group memberships, one value per set of coordinates in `x` or row/column in `x`.
 #' @param maxIter Numeric or integer: Maximum number of tries for re-balancing.
-#' @param ... Arguments to pass to \code{\link[stats]{hclust}}.
-#' 
+#' @param ... Arguments to pass to [stats::hclust()].
+#'
 #' @return Both functions return a vector of cluster assignments, one value per coordinate set.
 #' @examples
-#' 
+#'
 #' coords <- data.frame(
 #'   x = c(rnorm(60), rnorm(140, 5)),
 #'   y = c(rnorm(120), rnorm(80, -3))
 #' )
-#' 
+#'
 #' groups2 <- balancedClusters(coords, k = 2)
 #' groups4 <- balancedClusters(coords, k = 4)
 #' groups8 <- balancedClusters(coords, k = 8)
 #' groups16 <- balancedClusters(coords, k = 16)
-#' 
+#'
 #' oldpar <- par()
 #' par(mfrow = c(2, 2))
-#' 
+#'
 #' plot(coords, col = groups2, pch = groups2, main = '2 groups')
 #' plot(coords, col = groups4, pch = groups4, main = '4 groups')
 #' plot(coords, col = groups8, pch = groups8, main = '8 groups')
 #' plot(coords, col = groups16, pch = groups16, main = '16 groups')
-#' 
+#'
 #' par(oldpar)
-#' 
+#'
 #' @export
 balancedClusters <- function(x, k, maxIter = 100, ...) {
 

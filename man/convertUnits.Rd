@@ -10,7 +10,7 @@ convertUnits(from = NULL, to = NULL, x = NULL)
 \item{from, to}{Character: Names of the units to convert from/to. Partial matching is used, and case is ignored. Valid values are listed below. The \code{'*2'} values represent areas (e.g., \code{'m2'} is "meters-squared").
 \itemize{
 \item \code{'m'} or \code{'meters'}
-\item  \code{'m2'} or \code{'meters2'}
+\item \code{'m2'} or \code{'meters2'}
 \item \code{'km'} or \code{'kilometers'}
 \item \code{'km2'} or \code{'kilometers2'}
 \item \code{'mi'} or \code{'miles'}
@@ -37,12 +37,12 @@ convertUnits(from = 'm', to = 'km', 250)
 convertUnits(from = 'm', to = 'mi', 250)
 convertUnits(from = 'm2', to = 'km2', 250)
 
-# conversion factors 
+# conversion factors
 convertUnits(from = 'm', to = 'km')
 convertUnits(from = 'm')
 convertUnits(to = 'm')
 
 }
 \seealso{
-\code{\link{expandUnits}}, \code{\link{conversionFactors}}
+\code{\link[=expandUnits]{expandUnits()}}, \link{conversionFactors}
 }

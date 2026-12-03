@@ -20,5 +20,5 @@ x <- c('shots', 'were', 'exchanged at the ', 'hospital.')
 capIt(x)
 }
 \seealso{
-\code{\link{toupper}}, \code{\link{tolower}},
+\code{\link[=toupper]{toupper()}}, \code{\link[=tolower]{tolower()}},
 }

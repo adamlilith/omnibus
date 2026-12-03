@@ -31,18 +31,12 @@ bracket(6.8, by)
 bracket(3.2, by, index=TRUE)
 bracket(c(3.2, 9.8, 4), by)
 
-bracket(2, c(0, 1, 1, 1, 3, 5), index=TRUE)
+bracket(2, c(0, 1, 1, 1, 3, 5), index = TRUE)
 bracket(3, c(1, 2, 10))
 
-bracket(2.5, c(1, 2, 2, 2, 3, 3), index=TRUE)
-bracket(2.5, c(1, 2, 2, 2, 3, 3), index=TRUE, inner=FALSE)
-bracket(2.9, c(1, 2, 2, 2, 3, 3), index=TRUE)
-bracket(2.9, c(1, 2, 2, 2, 3, 3), index=TRUE, inner=FALSE)
-
-\donttest{
-by <- 1:10
-bracket(-100, by)
-bracket(100, by)
-}
+bracket(2.5, c(1, 2, 2, 2, 3, 3), index = TRUE)
+bracket(2.5, c(1, 2, 2, 2, 3, 3), index = TRUE, inner = FALSE)
+bracket(2.9, c(1, 2, 2, 2, 3, 3), index = TRUE)
+bracket(2.9, c(1, 2, 2, 2, 3, 3), index = TRUE, inner = FALSE)
 
 }

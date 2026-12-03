@@ -1,12 +1,12 @@
 #' Insert a column or row into a data frame or matrix
 #'
-#' This function inserts one or more columns or rows before or after another column or row in a data frame or matrix. It is similar to \code{\link{cbind}} except that the inserted column(s)/row(s) can be placed anywhere.
-#' @param x Data frame, matrix, or vector with same number of columns or rows or elements as \code{into}.
-#' @param into Data frame or matrix into which \code{x} is to be inserted.
-#' @param at Character, integer, or \code{NULL}. Name of column or column number or name of row or row number at which to do insertion. If \code{NULL} (default), the result is exactly the same as \code{cbind(into, x} except that it retains row numbers or column names from \code{into}.
-#' @param before Logical, if \code{TRUE} (default) then the insertion will occur in front of the column or row named in \code{at}, if \code{FALSE} then after. Ignored if \code{at} is \code{NULL}.
+#' This function inserts one or more columns or rows before or after another column or row in a data frame or matrix. It is similar to [cbind()] except that the inserted column(s)/row(s) can be placed anywhere.
+#' @param x Data frame, matrix, or vector with same number of columns or rows or elements as `into`.
+#' @param into Data frame or matrix into which `x` is to be inserted.
+#' @param at Character, integer, or `NULL`. Name of column or column number or name of row or row number at which to do insertion. If `NULL` (default), the result is exactly the same as `cbind(into, x` except that it retains row numbers or column names from `into`.
+#' @param before Logical, if `TRUE` (default) then the insertion will occur in front of the column or row named in `at`, if `FALSE` then after. Ignored if `at` is `NULL`.
 #' @return A data frame.
-#' @seealso \code{\link[base]{merge}}, \code{\link{cbind}}, \code{\link{insert}}
+#' @seealso [base::merge()], [cbind()], [insert()]
 #' @examples
 #'
 #' x <- data.frame(y1=11:15, y2=rev(letters)[1:5])

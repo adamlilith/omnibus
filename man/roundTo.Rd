@@ -11,7 +11,7 @@ roundTo(x, target, roundFx = round)
 
 \item{target}{Numeric.}
 
-\item{roundFx}{Any of \code{\link{round}}, \code{\link{floor}}, or \code{\link{ceiling}}.}
+\item{roundFx}{Any of \code{\link[=round]{round()}}, \code{\link[=floor]{floor()}}, or \code{\link[=ceiling]{ceiling()}}.}
 }
 \value{
 Numeric.

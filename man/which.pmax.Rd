@@ -41,5 +41,5 @@ which.pmax(a, b, c, na.rm=FALSE)
 which.pmin(a, b, c, na.rm=FALSE)
 }
 \seealso{
-\code{\link{which.max}}, \code{\link{which.min}}, \code{\link{pmax}}, \code{\link{pmin}}
+\code{\link[=which.max]{which.max()}}, \code{\link[=which.min]{which.min()}}, \code{\link[=pmax]{pmax()}}, \code{\link[=pmin]{pmin()}}
 }

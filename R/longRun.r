@@ -2,9 +2,9 @@
 #'
 #' This function returns the lengh of the longest run of a particular numeric value in a numeric vector.  A "run" is an uninterrupted  sequence of the same number. Runs can be "wrapped" so that if the sequence starts and ends with the target value then it is considered as a consecutive run.
 #' @param x Numeric vector.
-#' @param val Numeric. Value of the elements of \code{x} of which to calculate length of longest run.
-#' @param wrap Logical. If \code{TRUE} then runs can "wrap" from the end of \code{x} to the start of \code{x} if the first and last elements of \code{x} are equal to \code{val}.
-#' @param na.rm Logical. If \code{TRUE} then remove \code{NA}s first.
+#' @param val Numeric. Value of the elements of `x` of which to calculate length of longest run.
+#' @param wrap Logical. If `TRUE` then runs can "wrap" from the end of `x` to the start of `x` if the first and last elements of `x` are equal to `val`.
+#' @param na.rm Logical. If `TRUE` then remove `NA`s first.
 #' @return Integer.
 #' @seealso [base::rle()]
 #' @examples
