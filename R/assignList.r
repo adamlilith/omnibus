@@ -8,7 +8,7 @@
 #'
 #' @examples
 #' 
-#' create a named list
+#' # create a named list
 #' myList <- list(a_TEMP = 1, b_TEMP = 2, c_TEMP = 'three')
 #' ls() # What is in the environment before we assign the list?
 #' assignList(myList)

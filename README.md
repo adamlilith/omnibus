@@ -29,6 +29,7 @@ You may need to install the `remotes` package first.
 ## Data manipulation
 * `appendLists()`: Merge lists, appending elements with the same name.
 * `assignList()`: Assign values in a named list.
+* `balancedClusters()`: Cluster coordinates into equal-sized groups.
 * `bracket()`: Find values that bracket a given number.
 * `combineDf()`: Combine data frames with different schema.
 * `compareFloat()`: Compare two values to within floating-point precision.
@@ -44,6 +45,7 @@ You may need to install the `remotes` package first.
 * `mirror()`: Flip an object left-right (or up-down).
 * `mmode()`: Modal value(s).
 * `notIn()` and `%notin%`: Opposite of `%in%`.
+* `rebalanceClusters()`: Rebalance group assignments so clusters have equal size.
 * `renameCol()`: Rename a column.
 * `renumSeq()`: Renumber a sequence.
 * `rotateMatrix()`: Rotate a matrix.

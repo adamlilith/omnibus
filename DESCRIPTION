@@ -1,8 +1,8 @@
 Package: omnibus
 Type: Package
 Title: Helper Tools for Managing Data, Dates, Missing Values, and Text
-Version: 1.2.15
-Date: 2025-04-02
+Version: 1.2.16
+Date: 2026-12-02
 Authors@R: 
 	c(
 		person(
@@ -19,9 +19,8 @@ Description: An assortment of helper functions for managing data (e.g.,
 	row- to column-indexing), dates (e.g., intuiting year from messy date
 	strings), handling missing values (e.g., removing elements/rows across
 	multiple vectors or matrices if any have an NA), text (e.g.,
-	flushing reports to the console in real-time); and combining data frames
-	with different schema (copying, filling, or concatenating columns or
-	applying functions before combining).
+	flushing reports to the console in real-time); creating clusters of
+	equal size.
 Depends: R (>= 3.5.0)
 Imports:
 Suggests:
@@ -31,4 +30,4 @@ LazyLoad: yes
 URL: https://github.com/adamlilith/omnibus, https://adamlilith.github.io/omnibus/
 BugReports: https://github.com/adamlilith/omnibus/issues
 Encoding: UTF-8
-RoxygenNote: 7.3.2
+Config/roxygen2/version: 8.1.1

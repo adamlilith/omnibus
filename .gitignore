@@ -2,5 +2,5 @@
 .Rhistory
 .RData
 .Ruserdata
-omnibus_workspace.code-workspace
 docs
+*.code-workspace

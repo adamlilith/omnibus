@@ -8,6 +8,7 @@
 #' @section Data manipulation and properties:
 #' 		\code{\link{appendLists}}: Merge lists, appending elements with the same name. \cr
 #' 		\code{\link{assignList}}: Assign values in a named list. \cr
+#' 		\code{\link{balancedClusters}}: Cluster coordinates into equal-sized groups. \cr
 #' 		\code{\link{bracket}}: Find values that bracket a given number. \cr
 #' 		\code{\link{combineDf}}: Combine data frames with different schema. \cr
 #' 		\code{\link{compareFloat}}: Compare values to floating-point precision. \cr
@@ -23,6 +24,7 @@
 #' 		\code{\link{mmode}}: Modal value(s). \cr
 #' 		\code{\link{mergeLists}}: Merge lists, with precedence for elements of one list over another if they have the same names. \cr
 #' 		\code{\link{notIn}} and \code{\link[omnibus:notIn]{\%notin\%}}: Opposite of \code{\%in\%}. \cr
+#' 		\code{\link{rebalanceClusters}}: Rebalance group assignments so clusters have equal size. \cr
 #' 		\code{\link{renameCol}}: Rename a column. \cr
 #' 		\code{\link{renumSeq}}: Renumber a sequence. \cr
 #' 		\code{\link{rotateMatrix}}: Rotate a matrix. \cr
