@@ -1,4 +1,4 @@
-omnibus 1.2.16 (2026-12-02)
+omnibus 1.2.16 (2026-12-03)
 ===========
 o New function: `assignList()` creates objects in the calling environment with the same name as the list elements.  
 o New function: `balancedClusters()` creates equal-sized clusters from sets of coordinates.  
