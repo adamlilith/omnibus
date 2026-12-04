@@ -1,3 +1,9 @@
+omnibus 1.2.16 (2026-12-03)
+===========
+o New function: `assignList()` creates objects in the calling environment with the same name as the list elements.  
+o New function: `balancedClusters()` creates equal-sized clusters from sets of coordinates.  
+o New function: `rebalancedClusters()` rebalances clusters so they have equal size but are as compact as possible.  
+
 omnibus 1.2.15 (2024-04-02)
 ===========
 o Added function `runifMatrix()` that creates a random matrix with values standardized by row or column or all values.  

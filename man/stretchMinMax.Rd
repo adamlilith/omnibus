@@ -20,7 +20,7 @@ stretchMinMax(
 
 \item{upper}{Numeric, high end of range to which to stretch.}
 
-\item{nudgeUp, nudgeDown}{Logical, if \code{FALSE} (default) then do nothing. If \code{TRUE} then *after* rescaling to [0, 1], a small value will be added to all values of \code{x} equal to 0. This value is equal to \code{0.5 * min(x[x > 0])}.}
+\item{nudgeUp, nudgeDown}{Logical, if \code{FALSE} (default) then do nothing. If \code{TRUE} then \emph{after} rescaling to \verb{[0, 1]}, a small value will be added to all values of \code{x} equal to 0. This value is equal to \code{0.5 * min(x[x > 0])}.}
 
 \item{na.rm}{Logical, if \code{FALSE} (default) then if any values of \code{x} are \code{NA} then the returned value will be \code{NA}. If \code{TRUE} then \code{NA}'s are ignored in calculation.}
 }
@@ -45,5 +45,5 @@ stretchMinMax(x, na.rm=TRUE)
 
 }
 \seealso{
-\code{\link[base]{scale}}
+\code{\link[base:scale]{base::scale()}}
 }

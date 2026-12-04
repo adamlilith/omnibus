@@ -16,11 +16,12 @@ A list with one vector per matrix, plus 1) a vector named \code{startIndex} with
 }
 \description{
 This function turns a "ragged" matrix into a vector. Consider a case where you have a matrix that looks like:
-\cr\cr
-1, 0,  1\cr
-2, 3,  NA\cr
-NA, 4, NA\cr
-\cr
+}
+\details{
+1, 0,  1
+2, 3,  NA
+NA, 4, NA
+
 Here, each row represents a series of values, where missing values are represented by \code{NA}. This can be turned into a vector form going from left to right and top to bottom of the matrix, as in \code{c(1, 0, 1, 2, 3, 4)}, plus a vector \code{c(1, 4, 6)}, which provides the index of the first non-\code{NA} value in each row of the matrix in the vector, plus another vector, \code{c(1, 1, 1, 2, 2, 3)}, indicating the row to which each value in the vector belonged.
 }
 \examples{

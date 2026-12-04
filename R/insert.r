@@ -1,25 +1,25 @@
 #' Insert values into a vector
 #'
-#' This function inserts values into a vector, lengthening the overall vector. It is different from, say, \code{x[1:3] <- c('a', 'b', 'c')} which simply replaces the values at indices 1 through 3.
+#' This function inserts values into a vector, lengthening the overall vector. It is different from, say, `x[1:3] <- c('a', 'b', 'c')` which simply replaces the values at indices 1 through 3.
 #'
-#' @param x	Vector of numeric, integer, character, or other values of the class of \code{x} to be inserted.
-#' @param into Vector of values into which to insert \code{x}.
-#' @param at Vector of positions (indices) where \code{x} should be inserted. If the length of \code{x} is shorter than the length of \code{at}, then values in \code{x} will be recycled and a warning produced.
-#' @param warn If \code{TRUE}, provide warnings.
+#' @param x	Vector of numeric, integer, character, or other values of the class of `x` to be inserted.
+#' @param into Vector of values into which to insert `x`.
+#' @param at Vector of positions (indices) where `x` should be inserted. If the length of `x` is shorter than the length of `at`, then values in `x` will be recycled and a warning produced.
+#' @param warn If `TRUE`, provide warnings.
 #'
 #' @return Vector.
 #'
-#' @seealso \code{\link{insertCol}}, \code{\link{insertRow}}
+#' @seealso [insertCol()], [insertRow()]
 #'
 #' @examples
-#' 
+#'
 #' x <- -1:-3
 #' into <- 10:20
 #' at <- c(1, 3, 14)
 #' insert(x, into, at)
-#' 
+#'
 #' insert(-1, into, at)
-#' 
+#'
 #' @export
 insert <- function(x, into, at, warn = TRUE) {
 

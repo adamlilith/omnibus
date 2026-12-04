@@ -3,7 +3,7 @@
 #' This function rounds a value to a nearest "target" value (e.g., you could round 0.72 to the nearest 0.25, or 0.75).
 #' @param x Numeric.
 #' @param target Numeric.
-#' @param roundFx Any of \code{\link{round}}, \code{\link{floor}}, or \code{\link{ceiling}}. 
+#' @param roundFx Any of [round()], [floor()], or [ceiling()].
 #' @return Numeric.
 #' @examples
 #' roundTo(0.73, 0.05)

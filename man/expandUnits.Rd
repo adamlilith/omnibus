@@ -34,5 +34,5 @@ expandUnits(c('m', 'm2', 'ac', 'nm2'))
 
 }
 \seealso{
-\code{\link{convertUnits}}, \code{\link{conversionFactors}}
+\code{\link[=convertUnits]{convertUnits()}}, \link{conversionFactors}
 }

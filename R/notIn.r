@@ -1,4 +1,4 @@
-#' Opposite of '\%in\%'
+#' Opposite of '%in%'
 #'
 #' @description Indicate if elements of a vector are not in another vector.
 #'

@@ -37,5 +37,5 @@ isTRUE(x)
 isFALSE(x)
 }
 \seealso{
-\code{\link{isTRUE}}, \code{\link{isFALSE}}, \code{\link{TRUE}}, \code{\link{logical}}
+\code{\link[=isTRUE]{isTRUE()}}, \code{\link[=isFALSE]{isFALSE()}}, \link{TRUE}, \link{logical}
 }

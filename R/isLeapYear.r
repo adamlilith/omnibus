@@ -1,6 +1,6 @@
 #' Is a year a leap year?
 #'
-#' Returns \code{TRUE} if the year is a leap year. You can use "negative" years for BCE.
+#' Returns `TRUE` if the year is a leap year. You can use "negative" years for BCE.
 #' @param x Integer or vector of integers representing years.
 #' @return Vector of logical values.
 #' @examples

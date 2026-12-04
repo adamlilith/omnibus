@@ -22,5 +22,5 @@ c <- c(6, 7, 8, 9, 10, NA)
 naOmitMulti(a, b, c)
 }
 \seealso{
-\code{\link[stats]{na.omit}}
+\code{\link[stats:na.omit]{stats::na.omit()}}
 }

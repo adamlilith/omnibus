@@ -13,9 +13,9 @@ memUse(n = 10, orderBy = "size", decreasing = TRUE, pos = 1, ...)
 
 \item{decreasing}{Logical, if \code{TRUE} (default), objects are displayed from largest to smallest.}
 
-\item{pos}{Environment from which to obtain size of objects. Default is 1. See \code{\link{ls}}.}
+\item{pos}{Environment from which to obtain size of objects. Default is 1. See \code{\link[=ls]{ls()}}.}
 
-\item{...}{Other arguments to pass to \code{\link{ls}}.}
+\item{...}{Other arguments to pass to \code{\link[=ls]{ls()}}.}
 }
 \value{
 Data frame.

@@ -1,9 +1,9 @@
 #' Compare values using <, <=, >, >=, !=, and == (robust to NAs)
 #'
-#' This function and set of operators perform simple (vectorized) comparisons using \code{<}, \code{<=}, \code{>}, \code{>=}, \code{!=}, or \code{==} between values and \emph{always} returns \code{TRUE} or \code{FALSE}. \code{TRUE} only occurs if the condition can be evaluated and it is \code{TRUE}. \code{FALSE} is returned if the condition is \code{FALSE} \emph{or} it cannot be evaluated.
+#' This function and set of operators perform simple (vectorized) comparisons using `<`, `<=`, `>`, `>=`, `!=`, or `==` between values and _always_ returns `TRUE` or `FALSE`. `TRUE` only occurs if the condition can be evaluated and it is `TRUE`. `FALSE` is returned if the condition is `FALSE` _or_ it cannot be evaluated.
 #'
-#' @param op Character, the operation to perform: \code{'<'}, \code{'<='}, \code{'>'}, \code{'>='}, \code{'!='}, or \code{'=='}. Note this must be a character (i.e., put it in quotes).
-#' @param x,y Vectors of numeric, character, \code{NA}, and/or \code{NaN} values. This is the first value in the operation \code{x XXX y} where \code{XXX} is the operator in \code{op}. If \code{x} is shorter than \code{y} then \code{x} is recycled.
+#' @param op Character, the operation to perform: `'<'`, `'<='`, `'>'`, `'>='`, `'!='`, or `'=='`. Note this must be a character (i.e., put it in quotes).
+#' @param x,y Vectors of numeric, character, `NA`, and/or `NaN` values. This is the first value in the operation `x XXX y` where `XXX` is the operator in `op`. If `x` is shorter than `y` then `x` is recycled.
 #' @return Vector of logical values.
 #' @aliases grapes_less_than_na_grapes
 #' @examples

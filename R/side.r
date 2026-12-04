@@ -2,15 +2,15 @@
 #'
 #' This function extracts the leftmost or rightmost set of columns of a data frame or matrix.
 #'
-#' @param x A \code{data.frame} or \code{matrix}.
+#' @param x A `data.frame` or `matrix`.
 #'
-#' @param side Either 1 (left side) or 2 (right side), or \code{'left'} or \code{'right'}. Case is ignored and partial matching is used.
+#' @param side Either 1 (left side) or 2 (right side), or `'left'` or `'right'`. Case is ignored and partial matching is used.
 #'
 #' @param n Number of columns. The default is 3.
 #'
-#' @returns A \code{data.frame} or \code{matrix}.
+#' @returns A `data.frame` or `matrix`.
 #'
-#' @seealso \code{\link{corner}}, \code{\link[utils]{head}}, \code{\link[utils]{tail}}
+#' @seealso [corner()], [utils::head()], [utils::tail()]
 #'
 #' @examples
 #'

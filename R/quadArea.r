@@ -1,9 +1,9 @@
 #' Area of a quadrilateral
 #'
 #' Calculates the area of a quadrilateral by dividing it into two triangles and applying Heron's formula.
-#' @param x Numeric vector. \code{x} coordinates of quadrilateral.
-#' @param y Numeric vector. \code{y} coordinates of quadrilateral.
-#' @return Numeric (area of a quadrilateral in same units as \code{x} and \code{y}.
+#' @param x Numeric vector. `x` coordinates of quadrilateral.
+#' @param y Numeric vector. `y` coordinates of quadrilateral.
+#' @return Numeric (area of a quadrilateral in same units as `x` and `y`.
 #' @examples
 #' x <- c(0, 6, 4, 1)
 #' y <- c(0, 1, 7, 4)

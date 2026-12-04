@@ -29,5 +29,5 @@ side(iris, 1, 2)
 
 }
 \seealso{
-\code{\link{corner}}, \code{\link[utils]{head}}, \code{\link[utils]{tail}}
+\code{\link[=corner]{corner()}}, \code{\link[utils:head]{utils::head()}}, \code{\link[utils:tail]{utils::tail()}}
 }

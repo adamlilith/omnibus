@@ -18,6 +18,6 @@ data(conversionFactors)
 conversionFactors
 }
 \seealso{
-\code{\link{convertUnits}}, \code{\link{expandUnits}}
+\code{\link[=convertUnits]{convertUnits()}}, \code{\link[=expandUnits]{expandUnits()}}
 }
 \keyword{datasets}

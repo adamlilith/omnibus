@@ -40,7 +40,7 @@ x \%>=na\% y
 \arguments{
 \item{op}{Character, the operation to perform: \code{'<'}, \code{'<='}, \code{'>'}, \code{'>='}, \code{'!='}, or \code{'=='}. Note this must be a character (i.e., put it in quotes).}
 
-\item{x, y}{Vectors of numeric, character, \code{NA}, and/or \code{NaN} values. This is the first value in the operation \code{x XXX y} where \code{XXX} is the operator in \code{op}. If \code{x} is shorter than \code{y} then \code{x} is recycled.}
+\item{x, y}{Vectors of numeric, character, \code{NA}, and/or \code{NaN} values. This is the first value in the operation \verb{x XXX y} where \code{XXX} is the operator in \code{op}. If \code{x} is shorter than \code{y} then \code{x} is recycled.}
 }
 \value{
 Vector of logical values.

@@ -5,12 +5,11 @@
 #' @param nrow,ncol Number of rows and columns.
 #' @param min,max Minimum and maximum value of values.
 #' @param stand Any of:
-#' \itemize{
-#'	\item \code{NULL} (default): No standardization.
-#'	\item \code{'rows'}: Standardize so rows sum to 1.
-#'	\item \code{'columns'}: Standardize so columns sum to 1.
-#'	\item \code{'matrix'}: Standardize so all values sum to 1.
-#' }
+#'
+#' * `NULL` (default): No standardization.
+#' * `'rows'`: Standardize so rows sum to 1.
+#' * `'columns'`: Standardize so columns sum to 1.
+#' * `'matrix'`: Standardize so all values sum to 1.
 #' Partial matching is used and case is ignored.
 #'
 #' @returns A numeric matrix.

@@ -1,12 +1,12 @@
 #' For any object in a list that is also a list, unlist it
 #'
-#' @description This function takes as an argument a \code{list}. If any of its elements are also lists, it unlists them. The output is the same as the input, except that there will be one new element per element in each sublist, and the sublists will be removed.
+#' @description This function takes as an argument a `list`. If any of its elements are also lists, it unlists them. The output is the same as the input, except that there will be one new element per element in each sublist, and the sublists will be removed.
 #'
-#' @param x A \code{list}.
+#' @param x A `list`.
 #'
-#' @returns A \code{list}.
+#' @returns A `list`.
 #'
-#' @seealso \code{\link{unlist}}
+#' @seealso [unlist()]
 #'
 #' @examples
 #'

@@ -1,20 +1,20 @@
 #' Rename columns
 #'
-#' @description Rename columns of a \code{data.frame} or \code{matrix}.
+#' @description Rename columns of a `data.frame` or `matrix`.
 #'
-#' @param x A \code{data.frame} or \code{matrix}.
+#' @param x A `data.frame` or `matrix`.
 #' @param old Character vector with names(s), or numeric vector of the indices of the column(s) you want to rename.
 #' @param new Character vector of new names.
 #'
-#' @returns A \code{data.frame} or \code{matrix}.
+#' @returns A `data.frame` or `matrix`.
 #'
-#' @examples 
-#' 
+#' @examples
+#'
 #' x <- data.frame(old_x = 1:5, old_y = letters[1:5], old_z = LETTERS[1:5])
 #' x
 #' renameCol(x, c('old_y', 'old_z'), c('new_Y', 'new_Z'))
 #' renameCol(x, c(2, 3), c('new_Y', 'new_Z')) # same as above
-#' 
+#'
 #' # Long way:
 #' new <- c('new_Y', 'new_Z')
 #' colnames(x)[match(c('old_y', 'old_z'), colnames(x))] <- new

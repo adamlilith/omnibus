@@ -29,5 +29,5 @@ mergeLists(list3, list2, list1)
 
 }
 \seealso{
-\code{\link{appendLists}}
+\code{\link[=appendLists]{appendLists()}}
 }

@@ -1,6 +1,6 @@
 #' The smallest machine-readable number
 #'
-#' This function returns the smallest machine-readable number (equal to \code{.Machine$double.eps}).
+#' This function returns the smallest machine-readable number (equal to `.Machine$double.eps`).
 #' @return Numeric value.
 #' @examples
 #' eps()

@@ -10,4 +10,4 @@
 ^docs$
 ^pkgdown$
 ^\.github$
-omnibus_workspace.code-workspace
+^workspace_omnibus\.code-workspace$

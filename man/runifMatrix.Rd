@@ -17,8 +17,8 @@ runifMatrix(nrow, ncol, min = 0, max = 1, stand = NULL)
 \item \code{'rows'}: Standardize so rows sum to 1.
 \item \code{'columns'}: Standardize so columns sum to 1.
 \item \code{'matrix'}: Standardize so all values sum to 1.
-}
-Partial matching is used and case is ignored.}
+Partial matching is used and case is ignored.
+}}
 }
 \value{
 A numeric matrix.

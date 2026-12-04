@@ -18,30 +18,34 @@ combineDf(
 \arguments{
 \item{...}{Data frames to combine. These \emph{must} be listed in the order that they appear in the \code{crosswalk} table.}
 
-\item{crosswalk}{A \code{data.frame}. Column names are fields in the destination data frame. Each row corresponds to a different data frame to join. If \code{...} is not used then the first column \emph{must} have the paths and file names to CSV, TAB, Rdata, or RDS files representing data frames to join. All objects will be coerced to \code{data.frame}s.\cr
+\item{crosswalk}{A \code{data.frame}. Column names are fields in the destination data frame. Each row corresponds to a different data frame to join. If \code{...} is not used then the first column \emph{must} have the paths and file names to CSV, TAB, Rdata, or RDS files representing data frames to join. All objects will be coerced to \code{data.frame}s.
 
-Other than this column, the elements of each cell contain the name of the column in each source data frame that coincides with the column name in the \code{crosswalk} table.  For example, suppose the destination data frame is to have a column by the name of "species" with names of species within it. If the first source data frame has a column named "Species" and the second source data frame has a column named "scientificName", then the first value in \code{crosswalk} under its "species" column will be "Species" and the second "scientificName". This will take all the values in the "Species" field of the first source data frame and all the values in the "scientificName" field in the second source data frame and put them both into the "species" field of the destination frame.\cr
+Other than this column, the elements of each cell contain the name of the column in each source data frame that coincides with the column name in the \code{crosswalk} table.  For example, suppose the destination data frame is to have a column by the name of "species" with names of species within it. If the first source data frame has a column named "Species" and the second source data frame has a column named "scientificName", then the first value in \code{crosswalk} under its "species" column will be "Species" and the second "scientificName". This will take all the values in the "Species" field of the first source data frame and all the values in the "scientificName" field in the second source data frame and put them both into the "species" field of the destination frame.
 
 More complex operations can be done using the following in cells of \code{crosswalk}:
 \itemize{
-\item Filling all cells with a single value: If the value in the crosswalk cell begins with "\code{\%fill\%}", then the value that follows it will be repeated in destination data frame in each row. For example,\cr
+\item Filling all cells with a single value: If the value in the crosswalk cell begins with "\verb{\%fill\%}", then the value that follows it will be repeated in destination data frame in each row. For example,
+}
 
-\code{\%fill\% inspected}\cr
+\verb{\%fill\% inspected}
 
-will repeat the string "inspected" in every row of the output corresponding to the respective source data frame (any spaces immediately after \code{\%fill\%} are ignored).
-\item Concatenating (pasting) columns together: To combine multiple fields, begin crosswalk cell with "\code{\%cat\%}", then list the fields to combine (with or without commas separating them). For example, if the crosswalk cell has\cr
+will repeat the string "inspected" in every row of the output corresponding to the respective source data frame (any spaces immediately after \verb{\%fill\%} are ignored).
+\itemize{
+\item Concatenating (pasting) columns together: To combine multiple fields, begin crosswalk cell with "\verb{\%cat\%}", then list the fields to combine (with or without commas separating them). For example, if the crosswalk cell has
+}
 
-\code{\%cat\% field1 field2 field3}\cr
+\verb{\%cat\% field1 field2 field3}
 
 then the resulting column in the destination data frame will have values from \code{field1}, \code{field2}, and \code{field3} pasted together. See also argument \code{collapse}.
-\item Applying a function: You can manipulate values by including functions in the crosswalk cell. The crosswalk cell should begin with "\code{\%fun\%}", then be followed an expression to evaluate. Expressions should generally \emph{not} use the "\code{<-}" operator (or the equals operator used in the same way).  For example:\cr
+\itemize{
+\item Applying a function: You can manipulate values by including functions in the crosswalk cell. The crosswalk cell should begin with "\verb{\%fun\%}", then be followed an expression to evaluate. Expressions should generally \emph{not} use the "\verb{<-}" operator (or the equals operator used in the same way).  For example:
+}
 
-\code{\%fun\% ifelse(as.numeric(field1) >20, NA, as.numeric(field1))}\cr
+\verb{\%fun\% ifelse(as.numeric(field1) >20, NA, as.numeric(field1))}
 
-will create a column that is \code{NA} whenever values in \code{field1} are >20, and the value in \code{field1} otherwise. Note that for mathematical operations, it is almost always necessary to use \code{\link{as.numeric}} around column names representing numbers since fields are read in as characters.
-}}
+will create a column that is \code{NA} whenever values in \code{field1} are >20, and the value in \code{field1} otherwise. Note that for mathematical operations, it is almost always necessary to use \code{\link[=as.numeric]{as.numeric()}} around column names representing numbers since fields are read in as characters.}
 
-\item{collapse}{Character, specifies the string to put between fields combined with the \code{\%cat\%} operator in the \code{crosswalk} table.}
+\item{collapse}{Character, specifies the string to put between fields combined with the \verb{\%cat\%} operator in the \code{crosswalk} table.}
 
 \item{useColumns, excludeColumns}{Logical, character vector, integer vector, or \code{NULL}. Indicates which columns in the crosswalk table are to be used or not to be used. These can be given as a \code{TRUE}/\code{FALSE} vector, a vector of column names, or a vector of column index values (integers). You can only specify \code{useColumns} or \code{excludeColumns} at a time (one or both must be \code{NULL}).  If both are \code{NULL} (default), then all columns in the crosswalk will be used.}
 
@@ -55,11 +59,11 @@ will create a column that is \code{NA} whenever values in \code{field1} are >20,
 A data frame.
 }
 \description{
-This function combines multiple "source" data frames, possibly with different column names, into a single "destination" data frame.  Usually \code{\link[base]{merge}} will be faster and easier to implement if the columns to be merged on have the same names, and \code{\link{rbind}} will always be faster and much easier if the column names and data types match exactly.\cr
+This function combines multiple "source" data frames, possibly with different column names, into a single "destination" data frame.  Usually \code{\link[base:merge]{base::merge()}} will be faster and easier to implement if the columns to be merged on have the same names, and \code{\link[=rbind]{rbind()}} will always be faster and much easier if the column names and data types match exactly.
 
-The key tool in this function is a "crosswalk" table (a \code{data.frame}) that tells the function which fields in each source data frame match to the final fields in the destination data frame. Values in source data frame fields can be used as-is, combined across fields, or have functions applied to them before they are put into the destination data frame. If a source data frame doe snot gave a field that matches the destination field, a default value (including \code{NA}) can be assigned to all cells for that source data frame.\cr
+The key tool in this function is a "crosswalk" table (a \code{data.frame}) that tells the function which fields in each source data frame match to the final fields in the destination data frame. Values in source data frame fields can be used as-is, combined across fields, or have functions applied to them before they are put into the destination data frame. If a source data frame doe snot gave a field that matches the destination field, a default value (including \code{NA}) can be assigned to all cells for that source data frame.
 
-The data frames to be combined can be provided in \code{...} or as file names in the first column of the crosswalk table. These can be either CSV files (extension "\code{.csv}"), TAB files (extension "\code{.tab}"), "Rdata" files (read using \code{\link{load}} and with a "\code{.rda}" or "\code{.rdata}" extension), or "RDS" files (read using \code{\link{readRDS}} and with a "\code{.rds}" extension). The file type will be intuited from the extension, and its case does not matter. Note that if an object in an Rdata file has the same name as an object in this function (i.e., any of the arguments plus any objects internal to the function), this may cause a conflict. To help obviate this issue, all internal objects are named with a period at the end (e.g., "\code{crossCell.}" and "\code{countDf.}").\cr
+The data frames to be combined can be provided in \code{...} or as file names in the first column of the crosswalk table. These can be either CSV files (extension "\code{.csv}"), TAB files (extension "\code{.tab}"), "Rdata" files (read using \code{\link[=load]{load()}} and with a "\code{.rda}" or "\code{.rdata}" extension), or "RDS" files (read using \code{\link[=readRDS]{readRDS()}} and with a "\code{.rds}" extension). The file type will be intuited from the extension, and its case does not matter. Note that if an object in an Rdata file has the same name as an object in this function (i.e., any of the arguments plus any objects internal to the function), this may cause a conflict. To help obviate this issue, all internal objects are named with a period at the end (e.g., "\code{crossCell.}" and "\code{countDf.}").
 
 All cells in each source data frame will have leading and trailing white spaces removed before combining.
 }
@@ -81,5 +85,5 @@ combined
 
 }
 \seealso{
-\code{\link[base]{merge}}, \code{\link{rbind}}
+\code{\link[base:merge]{base::merge()}}, \code{\link[=rbind]{rbind()}}
 }

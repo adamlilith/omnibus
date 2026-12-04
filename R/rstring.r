@@ -1,12 +1,12 @@
 #' Make a nearly-guaranteed unique string
 #'
-#' \code{rstring()} makes a string that is statically extremely likely to be unique (using default options).
+#' `rstring()` makes a string that is statically extremely likely to be unique (using default options).
 #'
 #' @param n Numeric integer: How many strings to make (default is 1).
-#' 
-#' @param x Numeric integer: Number of letters and digits to use to make the string. Default is 12, leading to a probability of two matching random strings of <3.7E-18 if \code{filesafe = TRUE} and <3.1E-22 if \code{FALSE}.
-#' 
-#' @param filesafe Logical: If \code{TRUE} (default), make file-safe names (leading character is a letter).
+#'
+#' @param x Numeric integer: Number of letters and digits to use to make the string. Default is 12, leading to a probability of two matching random strings of <3.7E-18 if `filesafe = TRUE` and <3.1E-22 if `FALSE`.
+#'
+#' @param filesafe Logical: If `TRUE` (default), make file-safe names (leading character is a letter).
 #'
 #' @returns Character.
 #'
