@@ -13,8 +13,6 @@ Authors@R:
 			comment = c(ORCID = '0000-0002-6420-1659')
 		)
 	)
-Author: Adam B. Smith [aut, cre]
-Maintainer: Adam B. Smith <adam.smith@mobot.org>
 Description: An assortment of helper functions for managing data (e.g.,
 	rotating values in matrices by a user-defined angle, switching from
 	row- to column-indexing), dates (e.g., intuiting year from messy date
