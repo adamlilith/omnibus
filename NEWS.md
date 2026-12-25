@@ -3,6 +3,8 @@ omnibus 1.2.16 (2026-12-03)
 o New function: `assignList()` creates objects in the calling environment with the same name as the list elements.  
 o New function: `balancedClusters()` creates equal-sized clusters from sets of coordinates.  
 o New function: `rebalancedClusters()` rebalances clusters so they have equal size but are as compact as possible.  
+o `pmatchSafe()` now returns matches in the same order as the input when given more than one value.  
+o `pmatchSafe()` chooses exact matches over partial matches (e.g., `'cat'` matches `'cat'` and not `'caterpillar'`), unless `useFirst = TRUE`.  
 
 omnibus 1.2.15 (2024-04-02)
 ===========

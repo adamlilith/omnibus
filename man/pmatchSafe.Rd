@@ -19,21 +19,21 @@ pmatchSafe(
 
 \item{table}{Character vector: Values to which to match.}
 
-\item{useFirst}{Logical: If \code{TRUE}, and there is more than one match for a given \code{x}, then the first value in \code{table} that matches \code{x} will be returned (without an error or warning).}
+\item{useFirst}{Logical: If \code{TRUE}, and there is more than one match for a given \code{x}, then the first value in \code{table} that matches \code{x} will be returned (without an error or warning). This applies even if a later value in \code{table} matches \code{x} exactly.}
 
 \item{error}{Logical: If no match is found, return an error?}
 
-\item{ignoreCase}{Logical: If \code{TRUE} (default), ignore the case of values in \code{x} and \code{table} when checking for matches.}
+\item{ignoreCase}{Logical: If \code{TRUE} (default), ignore the case of values in \code{x} and \code{table} when checking for matches. If \code{TRUE}, \code{useFirst} is \code{FALSE}, and more than one value in \code{table} matches exactly except for case, then the value with the same case as \code{x} is returned, if there is one.}
 
 \item{nmax}{Positive numeric integer: Maximum allowable number of matches. If more than this number of matches is found, an error will be thrown (regardless of the value of \code{error}).}
 
 \item{...}{Arguments to pass to \code{\link[=pmatch]{pmatch()}}.}
 }
 \value{
-One or more of the values in \code{table}.
+One or more of the values in \code{table}, in the same order as the values in \code{x} that they match. If a value in \code{x} partially matches more than one value in \code{table} (and matches none exactly), its matches are returned together, in the order in which they appear in \code{table}. If \code{error = FALSE}, values of \code{x} with no match are returned as \code{NA}.
 }
 \description{
-This function is the same as \code{\link[=pmatch]{pmatch()}}, but it can throw an error instead of \code{NA} if not match is found, and can be forced to throw the error if more than the desired number of matches is found.
+This function is the same as \code{\link[=pmatch]{pmatch()}}, but it can throw an error instead of \code{NA} if not match is found, and can be forced to throw the error if more than the desired number of matches is found. If a value matches some values in \code{table} partially and others exactly, then only the exact match is returned, unless \code{useFirst} is \code{TRUE} (e.g., \code{'cat'} matches \code{'cat'} and not \code{'caterpillar'}).
 }
 \examples{
 
@@ -44,7 +44,15 @@ pmatchSafe('AP', c('apples', 'oranges', 'bananas'))
 pmatchSafe('AP', c('apples', 'oranges', 'bananas'),
     ignoreCase = FALSE, error = FALSE)
 
+# Output is in the same order as the input:
 pmatchSafe(c('ba', 'ap'), c('apples', 'oranges', 'bananas'))
+pmatchSafe(c('or', 'ba', 'ap'), c('apples', 'oranges', 'bananas'))
+
+# Exact matches are chosen over partial matches:
+pmatchSafe('cat', c('caterpillar', 'cat', 'catfish'))
+
+# ...unless the first match is requested:
+pmatchSafe('cat', c('caterpillar', 'cat', 'catfish'), useFirst = TRUE)
 
 # No match:
 tryCatch(
