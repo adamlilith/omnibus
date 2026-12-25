@@ -2,6 +2,8 @@
 
 ## omnibus 1.2.16 (2026-12-03)
 
+CRAN release: 2026-12-04
+
 o New function:
 [`assignList()`](https://adamlilith.github.io/omnibus/reference/assignList.md)
 creates objects in the calling environment with the same name as the
@@ -10,7 +12,19 @@ o New function:
 [`balancedClusters()`](https://adamlilith.github.io/omnibus/reference/balancedClusters.md)
 creates equal-sized clusters from sets of coordinates.  
 o New function: `rebalancedClusters()` rebalances clusters so they have
-equal size but are as compact as possible.
+equal size but are as compact as possible.  
+o
+[`pmatchSafe()`](https://adamlilith.github.io/omnibus/reference/pmatchSafe.md)
+now returns matches in the same order as the input when given more than
+one value.  
+o
+[`pmatchSafe()`](https://adamlilith.github.io/omnibus/reference/pmatchSafe.md)
+chooses exact matches over partial matches (e.g., `'cat'` matches
+`'cat'` and not `'caterpillar'`), unless `useFirst = TRUE`.  
+o
+[`pmatchSafe()`](https://adamlilith.github.io/omnibus/reference/pmatchSafe.md)
+treats `NA`s in the input as having no match: they cause an error if
+`error = TRUE` (default) and are returned as `NA` if `error = FALSE`.
 
 ## omnibus 1.2.15 (2024-04-02)
 
