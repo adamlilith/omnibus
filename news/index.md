@@ -29,8 +29,10 @@ list elements.
 o New function:
 [`balancedClusters()`](https://adamlilith.github.io/omnibus/reference/balancedClusters.md)
 creates equal-sized clusters from sets of coordinates.  
-o New function: `rebalancedClusters()` rebalances clusters so they have
-equal size but are as compact as possible.
+o New function:
+[`rebalanceClusters()`](https://adamlilith.github.io/omnibus/reference/balancedClusters.md)
+rebalances clusters so they have equal size but are as compact as
+possible.
 
 ## omnibus 1.2.15 (2025-04-02)
 
