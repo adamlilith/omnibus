@@ -3,6 +3,7 @@ omnibus 1.2.17 (2026-12-25)
 o `pmatchSafe()` now returns matches in the same order as the input when given more than one value.  
 o `pmatchSafe()` chooses exact matches over partial matches (e.g., `'cat'` matches `'cat'` and not `'caterpillar'`), unless `useFirst = TRUE`.  
 o `pmatchSafe()` treats `NA`s in the input as having no match: they cause an error if `error = TRUE` (default) and are returned as `NA` if `error = FALSE`.  
+o Removed argument `...` from `pmatchSafe()`, which was documented but never used.  
 
 omnibus 1.2.16 (2026-12-03)
 ===========
@@ -10,7 +11,7 @@ o New function: `assignList()` creates objects in the calling environment with t
 o New function: `balancedClusters()` creates equal-sized clusters from sets of coordinates.  
 o New function: `rebalancedClusters()` rebalances clusters so they have equal size but are as compact as possible.  
 
-omnibus 1.2.15 (2024-04-02)
+omnibus 1.2.15 (2025-04-02)
 ===========
 o Added function `runifMatrix()` that creates a random matrix with values standardized by row or column or all values.  
 o Added function `screenRes()` which returns the screen resolution in pixels.  
