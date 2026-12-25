@@ -21,7 +21,7 @@ pmatchSafe(
 
 \item{useFirst}{Logical: If \code{TRUE}, and there is more than one match for a given \code{x}, then the first value in \code{table} that matches \code{x} will be returned (without an error or warning). This applies even if a later value in \code{table} matches \code{x} exactly.}
 
-\item{error}{Logical: If no match is found, return an error?}
+\item{error}{Logical: If no match is found, return an error? If \code{FALSE}, then \code{NA} is returned for each value of \code{x} with no match. An \code{NA} in \code{x} never matches anything, so is treated the same way.}
 
 \item{ignoreCase}{Logical: If \code{TRUE} (default), ignore the case of values in \code{x} and \code{table} when checking for matches. If \code{TRUE}, \code{useFirst} is \code{FALSE}, and more than one value in \code{table} matches exactly except for case, then the value with the same case as \code{x} is returned, if there is one.}
 
@@ -63,6 +63,9 @@ tryCatch(
 pmatchSafe('kumquats', c('apples', 'oranges', 'bananas'), error = FALSE)
 
 pmatchSafe(c('ap', 'corn'), c('apples', 'oranges', 'bananas'), error = FALSE)
+
+# NAs in the input are treated as having no match:
+pmatchSafe(c('ba', NA, 'ap'), c('apples', 'oranges', 'bananas'), error = FALSE)
 
 # Too many matches:
 tryCatch(

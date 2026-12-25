@@ -5,7 +5,7 @@
 #' @param x Character: String to match.
 #' @param table Character vector: Values to which to match.
 #' @param useFirst Logical: If `TRUE`, and there is more than one match for a given `x`, then the first value in `table` that matches `x` will be returned (without an error or warning). This applies even if a later value in `table` matches `x` exactly.
-#' @param error Logical: If no match is found, return an error?
+#' @param error Logical: If no match is found, return an error? If `FALSE`, then `NA` is returned for each value of `x` with no match. An `NA` in `x` never matches anything, so is treated the same way.
 #' @param ignoreCase Logical: If `TRUE` (default), ignore the case of values in `x` and `table` when checking for matches. If `TRUE`, `useFirst` is `FALSE`, and more than one value in `table` matches exactly except for case, then the value with the same case as `x` is returned, if there is one.
 #' @param nmax Positive numeric integer: Maximum allowable number of matches. If more than this number of matches is found, an error will be thrown (regardless of the value of `error`).
 #' @param ... Arguments to pass to [pmatch()].
@@ -40,6 +40,9 @@
 #' pmatchSafe('kumquats', c('apples', 'oranges', 'bananas'), error = FALSE)
 #'
 #' pmatchSafe(c('ap', 'corn'), c('apples', 'oranges', 'bananas'), error = FALSE)
+#'
+#' # NAs in the input are treated as having no match:
+#' pmatchSafe(c('ba', NA, 'ap'), c('apples', 'oranges', 'bananas'), error = FALSE)
 #'
 #' # Too many matches:
 #' tryCatch(

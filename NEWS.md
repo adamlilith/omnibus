@@ -5,6 +5,7 @@ o New function: `balancedClusters()` creates equal-sized clusters from sets of c
 o New function: `rebalancedClusters()` rebalances clusters so they have equal size but are as compact as possible.  
 o `pmatchSafe()` now returns matches in the same order as the input when given more than one value.  
 o `pmatchSafe()` chooses exact matches over partial matches (e.g., `'cat'` matches `'cat'` and not `'caterpillar'`), unless `useFirst = TRUE`.  
+o `pmatchSafe()` treats `NA`s in the input as having no match: they cause an error if `error = TRUE` (default) and are returned as `NA` if `error = FALSE`.  
 
 omnibus 1.2.15 (2024-04-02)
 ===========
