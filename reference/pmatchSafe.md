@@ -17,8 +17,7 @@ pmatchSafe(
   useFirst = FALSE,
   error = TRUE,
   ignoreCase = TRUE,
-  nmax = length(x),
-  ...
+  nmax = length(x)
 )
 ```
 
@@ -57,10 +56,6 @@ pmatchSafe(
   Positive numeric integer: Maximum allowable number of matches. If more
   than this number of matches is found, an error will be thrown
   (regardless of the value of `error`).
-
-- ...:
-
-  Arguments to pass to [`pmatch()`](https://rdrr.io/r/base/pmatch.html).
 
 ## Value
 

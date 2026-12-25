@@ -41,7 +41,8 @@
 <h2 class="pkg-version" data-toc-text="1.2.17" id="omnibus-1217-2026-12-25">omnibus 1.2.17 (2026-12-25)<a class="anchor" aria-label="anchor" href="#omnibus-1217-2026-12-25"></a></h2>
 <p>o <code><a href="../reference/pmatchSafe.html">pmatchSafe()</a></code> now returns matches in the same order as the input when given more than one value.<br>
 o <code><a href="../reference/pmatchSafe.html">pmatchSafe()</a></code> chooses exact matches over partial matches (e.g., <code>'cat'</code> matches <code>'cat'</code> and not <code>'caterpillar'</code>), unless <code>useFirst = TRUE</code>.<br>
-o <code><a href="../reference/pmatchSafe.html">pmatchSafe()</a></code> treats <code>NA</code>s in the input as having no match: they cause an error if <code>error = TRUE</code> (default) and are returned as <code>NA</code> if <code>error = FALSE</code>.</p>
+o <code><a href="../reference/pmatchSafe.html">pmatchSafe()</a></code> treats <code>NA</code>s in the input as having no match: they cause an error if <code>error = TRUE</code> (default) and are returned as <code>NA</code> if <code>error = FALSE</code>.<br>
+o Removed argument <code>...</code> from <code><a href="../reference/pmatchSafe.html">pmatchSafe()</a></code>, which was documented but never used.</p>
 </div>
     <div class="section level2">
 <h2 class="pkg-version" data-toc-text="1.2.16" id="omnibus-1216-2026-12-03">omnibus 1.2.16 (2026-12-03)<a class="anchor" aria-label="anchor" href="#omnibus-1216-2026-12-03"></a></h2><p class="text-muted">CRAN release: 2026-12-04</p>
@@ -50,7 +51,7 @@ o New function: <code><a href="../reference/balancedClusters.html">balancedClust
 o New function: <code>rebalancedClusters()</code> rebalances clusters so they have equal size but are as compact as possible.</p>
 </div>
     <div class="section level2">
-<h2 class="pkg-version" data-toc-text="1.2.15" id="omnibus-1215-2024-04-02">omnibus 1.2.15 (2024-04-02)<a class="anchor" aria-label="anchor" href="#omnibus-1215-2024-04-02"></a></h2><p class="text-muted">CRAN release: 2025-04-03</p>
+<h2 class="pkg-version" data-toc-text="1.2.15" id="omnibus-1215-2025-04-02">omnibus 1.2.15 (2025-04-02)<a class="anchor" aria-label="anchor" href="#omnibus-1215-2025-04-02"></a></h2><p class="text-muted">CRAN release: 2025-04-03</p>
 <p>o Added function <code><a href="../reference/runifMatrix.html">runifMatrix()</a></code> that creates a random matrix with values standardized by row or column or all values.<br>
 o Added function <code><a href="../reference/screenRes.html">screenRes()</a></code> which returns the screen resolution in pixels.</p>
 </div>
