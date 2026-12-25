@@ -9,7 +9,7 @@ omnibus 1.2.16 (2026-12-03)
 ===========
 o New function: `assignList()` creates objects in the calling environment with the same name as the list elements.  
 o New function: `balancedClusters()` creates equal-sized clusters from sets of coordinates.  
-o New function: `rebalancedClusters()` rebalances clusters so they have equal size but are as compact as possible.  
+o New function: `rebalanceClusters()` rebalances clusters so they have equal size but are as compact as possible.  
 
 omnibus 1.2.15 (2025-04-02)
 ===========
