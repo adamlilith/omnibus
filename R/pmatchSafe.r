@@ -8,7 +8,6 @@
 #' @param error Logical: If no match is found, return an error? If `FALSE`, then `NA` is returned for each value of `x` with no match. An `NA` in `x` never matches anything, so is treated the same way.
 #' @param ignoreCase Logical: If `TRUE` (default), ignore the case of values in `x` and `table` when checking for matches. If `TRUE`, `useFirst` is `FALSE`, and more than one value in `table` matches exactly except for case, then the value with the same case as `x` is returned, if there is one.
 #' @param nmax Positive numeric integer: Maximum allowable number of matches. If more than this number of matches is found, an error will be thrown (regardless of the value of `error`).
-#' @param ... Arguments to pass to [pmatch()].
 #'
 #' @returns One or more of the values in `table`, in the same order as the values in `x` that they match. If a value in `x` partially matches more than one value in `table` (and matches none exactly), its matches are returned together, in the order in which they appear in `table`. If `error = FALSE`, values of `x` with no match are returned as `NA`.
 #'
@@ -51,7 +50,7 @@
 #' )
 #'
 #' @export
-pmatchSafe <- function(x, table, useFirst = FALSE, error = TRUE, ignoreCase = TRUE, nmax = length(x), ...) {
+pmatchSafe <- function(x, table, useFirst = FALSE, error = TRUE, ignoreCase = TRUE, nmax = length(x)) {
 
 	if (ignoreCase) {
 		

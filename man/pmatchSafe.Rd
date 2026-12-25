@@ -10,8 +10,7 @@ pmatchSafe(
   useFirst = FALSE,
   error = TRUE,
   ignoreCase = TRUE,
-  nmax = length(x),
-  ...
+  nmax = length(x)
 )
 }
 \arguments{
@@ -26,8 +25,6 @@ pmatchSafe(
 \item{ignoreCase}{Logical: If \code{TRUE} (default), ignore the case of values in \code{x} and \code{table} when checking for matches. If \code{TRUE}, \code{useFirst} is \code{FALSE}, and more than one value in \code{table} matches exactly except for case, then the value with the same case as \code{x} is returned, if there is one.}
 
 \item{nmax}{Positive numeric integer: Maximum allowable number of matches. If more than this number of matches is found, an error will be thrown (regardless of the value of \code{error}).}
-
-\item{...}{Arguments to pass to \code{\link[=pmatch]{pmatch()}}.}
 }
 \value{
 One or more of the values in \code{table}, in the same order as the values in \code{x} that they match. If a value in \code{x} partially matches more than one value in \code{table} (and matches none exactly), its matches are returned together, in the order in which they appear in \code{table}. If \code{error = FALSE}, values of \code{x} with no match are returned as \code{NA}.
