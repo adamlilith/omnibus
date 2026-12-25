@@ -1,8 +1,8 @@
 Package: omnibus
 Type: Package
 Title: Helper Tools for Managing Data, Dates, Missing Values, and Text
-Version: 1.2.16
-Date: 2026-12-03
+Version: 1.2.17
+Date: 2026-12-25
 Authors@R: 
 	c(
 		person(
@@ -13,8 +13,6 @@ Authors@R:
 			comment = c(ORCID = '0000-0002-6420-1659')
 		)
 	)
-Author: Adam B. Smith [aut, cre]
-Maintainer: Adam B. Smith <adam.smith@mobot.org>
 Description: An assortment of helper functions for managing data (e.g.,
 	rotating values in matrices by a user-defined angle, switching from
 	row- to column-indexing), dates (e.g., intuiting year from messy date
